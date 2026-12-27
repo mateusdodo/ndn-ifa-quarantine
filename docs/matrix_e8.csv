@@ -1,0 +1,2221 @@
+id,exps,labels,seed,args
+r00001,E8,A0,401,--arm=0 --RngRun=401
+r00002,E8,A0,402,--arm=0 --RngRun=402
+r00003,E8,A0,403,--arm=0 --RngRun=403
+r00004,E8,A0,404,--arm=0 --RngRun=404
+r00005,E8,A0,405,--arm=0 --RngRun=405
+r00006,E8,A0,406,--arm=0 --RngRun=406
+r00007,E8,A0,407,--arm=0 --RngRun=407
+r00008,E8,A0,408,--arm=0 --RngRun=408
+r00009,E8,A0,409,--arm=0 --RngRun=409
+r00010,E8,A0,410,--arm=0 --RngRun=410
+r00011,E8,A0,411,--arm=0 --RngRun=411
+r00012,E8,A0,412,--arm=0 --RngRun=412
+r00013,E8,A0,413,--arm=0 --RngRun=413
+r00014,E8,A0,414,--arm=0 --RngRun=414
+r00015,E8,A0,415,--arm=0 --RngRun=415
+r00016,E8,A0,416,--arm=0 --RngRun=416
+r00017,E8,A0,417,--arm=0 --RngRun=417
+r00018,E8,A0,418,--arm=0 --RngRun=418
+r00019,E8,A0,419,--arm=0 --RngRun=419
+r00020,E8,A0,420,--arm=0 --RngRun=420
+r00021,E8,A0,421,--arm=0 --RngRun=421
+r00022,E8,A0,422,--arm=0 --RngRun=422
+r00023,E8,A0,423,--arm=0 --RngRun=423
+r00024,E8,A0,424,--arm=0 --RngRun=424
+r00025,E8,A0,425,--arm=0 --RngRun=425
+r00026,E8,A0,426,--arm=0 --RngRun=426
+r00027,E8,A0,427,--arm=0 --RngRun=427
+r00028,E8,A0,428,--arm=0 --RngRun=428
+r00029,E8,A0,429,--arm=0 --RngRun=429
+r00030,E8,A0,430,--arm=0 --RngRun=430
+r00031,E8,A5,401,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=401
+r00032,E8,A5,402,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=402
+r00033,E8,A5,403,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=403
+r00034,E8,A5,404,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=404
+r00035,E8,A5,405,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=405
+r00036,E8,A5,406,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=406
+r00037,E8,A5,407,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=407
+r00038,E8,A5,408,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=408
+r00039,E8,A5,409,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=409
+r00040,E8,A5,410,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=410
+r00041,E8,A5,411,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=411
+r00042,E8,A5,412,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=412
+r00043,E8,A5,413,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=413
+r00044,E8,A5,414,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=414
+r00045,E8,A5,415,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=415
+r00046,E8,A5,416,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=416
+r00047,E8,A5,417,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=417
+r00048,E8,A5,418,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=418
+r00049,E8,A5,419,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=419
+r00050,E8,A5,420,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=420
+r00051,E8,A5,421,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=421
+r00052,E8,A5,422,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=422
+r00053,E8,A5,423,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=423
+r00054,E8,A5,424,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=424
+r00055,E8,A5,425,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=425
+r00056,E8,A5,426,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=426
+r00057,E8,A5,427,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=427
+r00058,E8,A5,428,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=428
+r00059,E8,A5,429,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=429
+r00060,E8,A5,430,--arm=5 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=430
+r00061,E8,A5D,401,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=401
+r00062,E8,A5D,402,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=402
+r00063,E8,A5D,403,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=403
+r00064,E8,A5D,404,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=404
+r00065,E8,A5D,405,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=405
+r00066,E8,A5D,406,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=406
+r00067,E8,A5D,407,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=407
+r00068,E8,A5D,408,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=408
+r00069,E8,A5D,409,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=409
+r00070,E8,A5D,410,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=410
+r00071,E8,A5D,411,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=411
+r00072,E8,A5D,412,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=412
+r00073,E8,A5D,413,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=413
+r00074,E8,A5D,414,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=414
+r00075,E8,A5D,415,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=415
+r00076,E8,A5D,416,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=416
+r00077,E8,A5D,417,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=417
+r00078,E8,A5D,418,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=418
+r00079,E8,A5D,419,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=419
+r00080,E8,A5D,420,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=420
+r00081,E8,A5D,421,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=421
+r00082,E8,A5D,422,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=422
+r00083,E8,A5D,423,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=423
+r00084,E8,A5D,424,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=424
+r00085,E8,A5D,425,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=425
+r00086,E8,A5D,426,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=426
+r00087,E8,A5D,427,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=427
+r00088,E8,A5D,428,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=428
+r00089,E8,A5D,429,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=429
+r00090,E8,A5D,430,--action=2 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=430
+r00091,E8,A5L,401,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=401
+r00092,E8,A5L,402,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=402
+r00093,E8,A5L,403,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=403
+r00094,E8,A5L,404,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=404
+r00095,E8,A5L,405,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=405
+r00096,E8,A5L,406,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=406
+r00097,E8,A5L,407,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=407
+r00098,E8,A5L,408,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=408
+r00099,E8,A5L,409,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=409
+r00100,E8,A5L,410,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=410
+r00101,E8,A5L,411,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=411
+r00102,E8,A5L,412,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=412
+r00103,E8,A5L,413,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=413
+r00104,E8,A5L,414,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=414
+r00105,E8,A5L,415,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=415
+r00106,E8,A5L,416,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=416
+r00107,E8,A5L,417,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=417
+r00108,E8,A5L,418,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=418
+r00109,E8,A5L,419,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=419
+r00110,E8,A5L,420,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=420
+r00111,E8,A5L,421,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=421
+r00112,E8,A5L,422,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=422
+r00113,E8,A5L,423,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=423
+r00114,E8,A5L,424,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=424
+r00115,E8,A5L,425,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=425
+r00116,E8,A5L,426,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=426
+r00117,E8,A5L,427,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=427
+r00118,E8,A5L,428,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=428
+r00119,E8,A5L,429,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=429
+r00120,E8,A5L,430,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=430
+r00121,E8,A2,401,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=401
+r00122,E8,A2,402,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=402
+r00123,E8,A2,403,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=403
+r00124,E8,A2,404,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=404
+r00125,E8,A2,405,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=405
+r00126,E8,A2,406,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=406
+r00127,E8,A2,407,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=407
+r00128,E8,A2,408,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=408
+r00129,E8,A2,409,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=409
+r00130,E8,A2,410,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=410
+r00131,E8,A2,411,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=411
+r00132,E8,A2,412,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=412
+r00133,E8,A2,413,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=413
+r00134,E8,A2,414,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=414
+r00135,E8,A2,415,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=415
+r00136,E8,A2,416,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=416
+r00137,E8,A2,417,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=417
+r00138,E8,A2,418,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=418
+r00139,E8,A2,419,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=419
+r00140,E8,A2,420,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=420
+r00141,E8,A2,421,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=421
+r00142,E8,A2,422,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=422
+r00143,E8,A2,423,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=423
+r00144,E8,A2,424,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=424
+r00145,E8,A2,425,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=425
+r00146,E8,A2,426,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=426
+r00147,E8,A2,427,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=427
+r00148,E8,A2,428,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=428
+r00149,E8,A2,429,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=429
+r00150,E8,A2,430,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=430
+r00151,E8,A2,401,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=401
+r00152,E8,A2,402,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=402
+r00153,E8,A2,403,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=403
+r00154,E8,A2,404,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=404
+r00155,E8,A2,405,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=405
+r00156,E8,A2,406,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=406
+r00157,E8,A2,407,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=407
+r00158,E8,A2,408,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=408
+r00159,E8,A2,409,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=409
+r00160,E8,A2,410,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=410
+r00161,E8,A2,411,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=411
+r00162,E8,A2,412,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=412
+r00163,E8,A2,413,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=413
+r00164,E8,A2,414,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=414
+r00165,E8,A2,415,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=415
+r00166,E8,A2,416,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=416
+r00167,E8,A2,417,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=417
+r00168,E8,A2,418,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=418
+r00169,E8,A2,419,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=419
+r00170,E8,A2,420,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=420
+r00171,E8,A2,421,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=421
+r00172,E8,A2,422,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=422
+r00173,E8,A2,423,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=423
+r00174,E8,A2,424,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=424
+r00175,E8,A2,425,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=425
+r00176,E8,A2,426,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=426
+r00177,E8,A2,427,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=427
+r00178,E8,A2,428,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=428
+r00179,E8,A2,429,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=429
+r00180,E8,A2,430,--arm=2 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=430
+r00181,E8,A5,401,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=401
+r00182,E8,A5,402,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=402
+r00183,E8,A5,403,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=403
+r00184,E8,A5,404,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=404
+r00185,E8,A5,405,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=405
+r00186,E8,A5,406,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=406
+r00187,E8,A5,407,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=407
+r00188,E8,A5,408,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=408
+r00189,E8,A5,409,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=409
+r00190,E8,A5,410,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=410
+r00191,E8,A5,411,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=411
+r00192,E8,A5,412,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=412
+r00193,E8,A5,413,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=413
+r00194,E8,A5,414,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=414
+r00195,E8,A5,415,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=415
+r00196,E8,A5,416,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=416
+r00197,E8,A5,417,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=417
+r00198,E8,A5,418,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=418
+r00199,E8,A5,419,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=419
+r00200,E8,A5,420,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=420
+r00201,E8,A5,421,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=421
+r00202,E8,A5,422,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=422
+r00203,E8,A5,423,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=423
+r00204,E8,A5,424,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=424
+r00205,E8,A5,425,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=425
+r00206,E8,A5,426,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=426
+r00207,E8,A5,427,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=427
+r00208,E8,A5,428,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=428
+r00209,E8,A5,429,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=429
+r00210,E8,A5,430,--arm=5 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=430
+r00211,E8,A5D,401,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=401
+r00212,E8,A5D,402,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=402
+r00213,E8,A5D,403,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=403
+r00214,E8,A5D,404,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=404
+r00215,E8,A5D,405,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=405
+r00216,E8,A5D,406,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=406
+r00217,E8,A5D,407,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=407
+r00218,E8,A5D,408,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=408
+r00219,E8,A5D,409,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=409
+r00220,E8,A5D,410,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=410
+r00221,E8,A5D,411,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=411
+r00222,E8,A5D,412,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=412
+r00223,E8,A5D,413,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=413
+r00224,E8,A5D,414,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=414
+r00225,E8,A5D,415,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=415
+r00226,E8,A5D,416,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=416
+r00227,E8,A5D,417,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=417
+r00228,E8,A5D,418,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=418
+r00229,E8,A5D,419,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=419
+r00230,E8,A5D,420,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=420
+r00231,E8,A5D,421,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=421
+r00232,E8,A5D,422,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=422
+r00233,E8,A5D,423,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=423
+r00234,E8,A5D,424,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=424
+r00235,E8,A5D,425,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=425
+r00236,E8,A5D,426,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=426
+r00237,E8,A5D,427,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=427
+r00238,E8,A5D,428,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=428
+r00239,E8,A5D,429,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=429
+r00240,E8,A5D,430,--action=2 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=430
+r00241,E8,A5L,401,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=401
+r00242,E8,A5L,402,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=402
+r00243,E8,A5L,403,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=403
+r00244,E8,A5L,404,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=404
+r00245,E8,A5L,405,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=405
+r00246,E8,A5L,406,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=406
+r00247,E8,A5L,407,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=407
+r00248,E8,A5L,408,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=408
+r00249,E8,A5L,409,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=409
+r00250,E8,A5L,410,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=410
+r00251,E8,A5L,411,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=411
+r00252,E8,A5L,412,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=412
+r00253,E8,A5L,413,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=413
+r00254,E8,A5L,414,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=414
+r00255,E8,A5L,415,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=415
+r00256,E8,A5L,416,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=416
+r00257,E8,A5L,417,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=417
+r00258,E8,A5L,418,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=418
+r00259,E8,A5L,419,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=419
+r00260,E8,A5L,420,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=420
+r00261,E8,A5L,421,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=421
+r00262,E8,A5L,422,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=422
+r00263,E8,A5L,423,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=423
+r00264,E8,A5L,424,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=424
+r00265,E8,A5L,425,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=425
+r00266,E8,A5L,426,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=426
+r00267,E8,A5L,427,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=427
+r00268,E8,A5L,428,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=428
+r00269,E8,A5L,429,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=429
+r00270,E8,A5L,430,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=430
+r00271,E8,A2,401,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=401
+r00272,E8,A2,402,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=402
+r00273,E8,A2,403,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=403
+r00274,E8,A2,404,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=404
+r00275,E8,A2,405,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=405
+r00276,E8,A2,406,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=406
+r00277,E8,A2,407,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=407
+r00278,E8,A2,408,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=408
+r00279,E8,A2,409,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=409
+r00280,E8,A2,410,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=410
+r00281,E8,A2,411,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=411
+r00282,E8,A2,412,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=412
+r00283,E8,A2,413,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=413
+r00284,E8,A2,414,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=414
+r00285,E8,A2,415,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=415
+r00286,E8,A2,416,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=416
+r00287,E8,A2,417,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=417
+r00288,E8,A2,418,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=418
+r00289,E8,A2,419,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=419
+r00290,E8,A2,420,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=420
+r00291,E8,A2,421,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=421
+r00292,E8,A2,422,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=422
+r00293,E8,A2,423,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=423
+r00294,E8,A2,424,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=424
+r00295,E8,A2,425,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=425
+r00296,E8,A2,426,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=426
+r00297,E8,A2,427,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=427
+r00298,E8,A2,428,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=428
+r00299,E8,A2,429,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=429
+r00300,E8,A2,430,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=430
+r00301,E8,A2,401,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=401
+r00302,E8,A2,402,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=402
+r00303,E8,A2,403,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=403
+r00304,E8,A2,404,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=404
+r00305,E8,A2,405,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=405
+r00306,E8,A2,406,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=406
+r00307,E8,A2,407,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=407
+r00308,E8,A2,408,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=408
+r00309,E8,A2,409,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=409
+r00310,E8,A2,410,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=410
+r00311,E8,A2,411,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=411
+r00312,E8,A2,412,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=412
+r00313,E8,A2,413,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=413
+r00314,E8,A2,414,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=414
+r00315,E8,A2,415,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=415
+r00316,E8,A2,416,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=416
+r00317,E8,A2,417,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=417
+r00318,E8,A2,418,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=418
+r00319,E8,A2,419,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=419
+r00320,E8,A2,420,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=420
+r00321,E8,A2,421,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=421
+r00322,E8,A2,422,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=422
+r00323,E8,A2,423,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=423
+r00324,E8,A2,424,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=424
+r00325,E8,A2,425,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=425
+r00326,E8,A2,426,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=426
+r00327,E8,A2,427,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=427
+r00328,E8,A2,428,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=428
+r00329,E8,A2,429,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=429
+r00330,E8,A2,430,--arm=2 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=430
+r00331,E8,A5,401,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=401
+r00332,E8,A5,402,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=402
+r00333,E8,A5,403,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=403
+r00334,E8,A5,404,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=404
+r00335,E8,A5,405,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=405
+r00336,E8,A5,406,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=406
+r00337,E8,A5,407,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=407
+r00338,E8,A5,408,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=408
+r00339,E8,A5,409,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=409
+r00340,E8,A5,410,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=410
+r00341,E8,A5,411,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=411
+r00342,E8,A5,412,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=412
+r00343,E8,A5,413,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=413
+r00344,E8,A5,414,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=414
+r00345,E8,A5,415,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=415
+r00346,E8,A5,416,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=416
+r00347,E8,A5,417,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=417
+r00348,E8,A5,418,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=418
+r00349,E8,A5,419,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=419
+r00350,E8,A5,420,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=420
+r00351,E8,A5,421,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=421
+r00352,E8,A5,422,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=422
+r00353,E8,A5,423,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=423
+r00354,E8,A5,424,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=424
+r00355,E8,A5,425,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=425
+r00356,E8,A5,426,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=426
+r00357,E8,A5,427,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=427
+r00358,E8,A5,428,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=428
+r00359,E8,A5,429,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=429
+r00360,E8,A5,430,--arm=5 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=430
+r00361,E8,A5D,401,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=401
+r00362,E8,A5D,402,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=402
+r00363,E8,A5D,403,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=403
+r00364,E8,A5D,404,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=404
+r00365,E8,A5D,405,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=405
+r00366,E8,A5D,406,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=406
+r00367,E8,A5D,407,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=407
+r00368,E8,A5D,408,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=408
+r00369,E8,A5D,409,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=409
+r00370,E8,A5D,410,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=410
+r00371,E8,A5D,411,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=411
+r00372,E8,A5D,412,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=412
+r00373,E8,A5D,413,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=413
+r00374,E8,A5D,414,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=414
+r00375,E8,A5D,415,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=415
+r00376,E8,A5D,416,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=416
+r00377,E8,A5D,417,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=417
+r00378,E8,A5D,418,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=418
+r00379,E8,A5D,419,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=419
+r00380,E8,A5D,420,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=420
+r00381,E8,A5D,421,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=421
+r00382,E8,A5D,422,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=422
+r00383,E8,A5D,423,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=423
+r00384,E8,A5D,424,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=424
+r00385,E8,A5D,425,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=425
+r00386,E8,A5D,426,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=426
+r00387,E8,A5D,427,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=427
+r00388,E8,A5D,428,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=428
+r00389,E8,A5D,429,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=429
+r00390,E8,A5D,430,--action=2 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=430
+r00391,E8,A5L,401,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=401
+r00392,E8,A5L,402,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=402
+r00393,E8,A5L,403,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=403
+r00394,E8,A5L,404,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=404
+r00395,E8,A5L,405,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=405
+r00396,E8,A5L,406,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=406
+r00397,E8,A5L,407,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=407
+r00398,E8,A5L,408,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=408
+r00399,E8,A5L,409,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=409
+r00400,E8,A5L,410,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=410
+r00401,E8,A5L,411,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=411
+r00402,E8,A5L,412,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=412
+r00403,E8,A5L,413,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=413
+r00404,E8,A5L,414,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=414
+r00405,E8,A5L,415,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=415
+r00406,E8,A5L,416,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=416
+r00407,E8,A5L,417,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=417
+r00408,E8,A5L,418,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=418
+r00409,E8,A5L,419,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=419
+r00410,E8,A5L,420,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=420
+r00411,E8,A5L,421,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=421
+r00412,E8,A5L,422,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=422
+r00413,E8,A5L,423,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=423
+r00414,E8,A5L,424,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=424
+r00415,E8,A5L,425,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=425
+r00416,E8,A5L,426,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=426
+r00417,E8,A5L,427,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=427
+r00418,E8,A5L,428,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=428
+r00419,E8,A5L,429,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=429
+r00420,E8,A5L,430,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=430
+r00421,E8,A2,401,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=401
+r00422,E8,A2,402,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=402
+r00423,E8,A2,403,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=403
+r00424,E8,A2,404,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=404
+r00425,E8,A2,405,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=405
+r00426,E8,A2,406,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=406
+r00427,E8,A2,407,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=407
+r00428,E8,A2,408,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=408
+r00429,E8,A2,409,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=409
+r00430,E8,A2,410,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=410
+r00431,E8,A2,411,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=411
+r00432,E8,A2,412,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=412
+r00433,E8,A2,413,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=413
+r00434,E8,A2,414,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=414
+r00435,E8,A2,415,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=415
+r00436,E8,A2,416,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=416
+r00437,E8,A2,417,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=417
+r00438,E8,A2,418,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=418
+r00439,E8,A2,419,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=419
+r00440,E8,A2,420,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=420
+r00441,E8,A2,421,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=421
+r00442,E8,A2,422,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=422
+r00443,E8,A2,423,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=423
+r00444,E8,A2,424,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=424
+r00445,E8,A2,425,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=425
+r00446,E8,A2,426,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=426
+r00447,E8,A2,427,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=427
+r00448,E8,A2,428,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=428
+r00449,E8,A2,429,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=429
+r00450,E8,A2,430,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=430
+r00451,E8,A2,401,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=401
+r00452,E8,A2,402,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=402
+r00453,E8,A2,403,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=403
+r00454,E8,A2,404,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=404
+r00455,E8,A2,405,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=405
+r00456,E8,A2,406,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=406
+r00457,E8,A2,407,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=407
+r00458,E8,A2,408,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=408
+r00459,E8,A2,409,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=409
+r00460,E8,A2,410,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=410
+r00461,E8,A2,411,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=411
+r00462,E8,A2,412,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=412
+r00463,E8,A2,413,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=413
+r00464,E8,A2,414,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=414
+r00465,E8,A2,415,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=415
+r00466,E8,A2,416,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=416
+r00467,E8,A2,417,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=417
+r00468,E8,A2,418,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=418
+r00469,E8,A2,419,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=419
+r00470,E8,A2,420,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=420
+r00471,E8,A2,421,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=421
+r00472,E8,A2,422,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=422
+r00473,E8,A2,423,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=423
+r00474,E8,A2,424,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=424
+r00475,E8,A2,425,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=425
+r00476,E8,A2,426,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=426
+r00477,E8,A2,427,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=427
+r00478,E8,A2,428,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=428
+r00479,E8,A2,429,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=429
+r00480,E8,A2,430,--arm=2 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=430
+r00481,E8,A5,401,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=401
+r00482,E8,A5,402,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=402
+r00483,E8,A5,403,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=403
+r00484,E8,A5,404,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=404
+r00485,E8,A5,405,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=405
+r00486,E8,A5,406,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=406
+r00487,E8,A5,407,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=407
+r00488,E8,A5,408,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=408
+r00489,E8,A5,409,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=409
+r00490,E8,A5,410,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=410
+r00491,E8,A5,411,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=411
+r00492,E8,A5,412,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=412
+r00493,E8,A5,413,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=413
+r00494,E8,A5,414,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=414
+r00495,E8,A5,415,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=415
+r00496,E8,A5,416,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=416
+r00497,E8,A5,417,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=417
+r00498,E8,A5,418,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=418
+r00499,E8,A5,419,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=419
+r00500,E8,A5,420,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=420
+r00501,E8,A5,421,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=421
+r00502,E8,A5,422,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=422
+r00503,E8,A5,423,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=423
+r00504,E8,A5,424,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=424
+r00505,E8,A5,425,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=425
+r00506,E8,A5,426,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=426
+r00507,E8,A5,427,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=427
+r00508,E8,A5,428,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=428
+r00509,E8,A5,429,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=429
+r00510,E8,A5,430,--arm=5 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=430
+r00511,E8,A5D,401,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=401
+r00512,E8,A5D,402,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=402
+r00513,E8,A5D,403,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=403
+r00514,E8,A5D,404,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=404
+r00515,E8,A5D,405,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=405
+r00516,E8,A5D,406,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=406
+r00517,E8,A5D,407,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=407
+r00518,E8,A5D,408,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=408
+r00519,E8,A5D,409,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=409
+r00520,E8,A5D,410,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=410
+r00521,E8,A5D,411,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=411
+r00522,E8,A5D,412,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=412
+r00523,E8,A5D,413,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=413
+r00524,E8,A5D,414,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=414
+r00525,E8,A5D,415,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=415
+r00526,E8,A5D,416,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=416
+r00527,E8,A5D,417,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=417
+r00528,E8,A5D,418,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=418
+r00529,E8,A5D,419,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=419
+r00530,E8,A5D,420,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=420
+r00531,E8,A5D,421,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=421
+r00532,E8,A5D,422,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=422
+r00533,E8,A5D,423,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=423
+r00534,E8,A5D,424,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=424
+r00535,E8,A5D,425,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=425
+r00536,E8,A5D,426,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=426
+r00537,E8,A5D,427,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=427
+r00538,E8,A5D,428,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=428
+r00539,E8,A5D,429,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=429
+r00540,E8,A5D,430,--action=2 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=430
+r00541,E8,A5L,401,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=401
+r00542,E8,A5L,402,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=402
+r00543,E8,A5L,403,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=403
+r00544,E8,A5L,404,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=404
+r00545,E8,A5L,405,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=405
+r00546,E8,A5L,406,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=406
+r00547,E8,A5L,407,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=407
+r00548,E8,A5L,408,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=408
+r00549,E8,A5L,409,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=409
+r00550,E8,A5L,410,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=410
+r00551,E8,A5L,411,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=411
+r00552,E8,A5L,412,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=412
+r00553,E8,A5L,413,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=413
+r00554,E8,A5L,414,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=414
+r00555,E8,A5L,415,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=415
+r00556,E8,A5L,416,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=416
+r00557,E8,A5L,417,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=417
+r00558,E8,A5L,418,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=418
+r00559,E8,A5L,419,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=419
+r00560,E8,A5L,420,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=420
+r00561,E8,A5L,421,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=421
+r00562,E8,A5L,422,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=422
+r00563,E8,A5L,423,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=423
+r00564,E8,A5L,424,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=424
+r00565,E8,A5L,425,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=425
+r00566,E8,A5L,426,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=426
+r00567,E8,A5L,427,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=427
+r00568,E8,A5L,428,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=428
+r00569,E8,A5L,429,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=429
+r00570,E8,A5L,430,--actFrac=0.05 --action=1 --arm=5 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=430
+r00571,E8,A2,401,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=401
+r00572,E8,A2,402,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=402
+r00573,E8,A2,403,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=403
+r00574,E8,A2,404,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=404
+r00575,E8,A2,405,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=405
+r00576,E8,A2,406,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=406
+r00577,E8,A2,407,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=407
+r00578,E8,A2,408,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=408
+r00579,E8,A2,409,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=409
+r00580,E8,A2,410,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=410
+r00581,E8,A2,411,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=411
+r00582,E8,A2,412,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=412
+r00583,E8,A2,413,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=413
+r00584,E8,A2,414,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=414
+r00585,E8,A2,415,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=415
+r00586,E8,A2,416,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=416
+r00587,E8,A2,417,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=417
+r00588,E8,A2,418,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=418
+r00589,E8,A2,419,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=419
+r00590,E8,A2,420,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=420
+r00591,E8,A2,421,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=421
+r00592,E8,A2,422,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=422
+r00593,E8,A2,423,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=423
+r00594,E8,A2,424,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=424
+r00595,E8,A2,425,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=425
+r00596,E8,A2,426,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=426
+r00597,E8,A2,427,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=427
+r00598,E8,A2,428,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=428
+r00599,E8,A2,429,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=429
+r00600,E8,A2,430,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=430
+r00601,E8,A2,401,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=401
+r00602,E8,A2,402,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=402
+r00603,E8,A2,403,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=403
+r00604,E8,A2,404,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=404
+r00605,E8,A2,405,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=405
+r00606,E8,A2,406,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=406
+r00607,E8,A2,407,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=407
+r00608,E8,A2,408,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=408
+r00609,E8,A2,409,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=409
+r00610,E8,A2,410,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=410
+r00611,E8,A2,411,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=411
+r00612,E8,A2,412,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=412
+r00613,E8,A2,413,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=413
+r00614,E8,A2,414,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=414
+r00615,E8,A2,415,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=415
+r00616,E8,A2,416,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=416
+r00617,E8,A2,417,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=417
+r00618,E8,A2,418,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=418
+r00619,E8,A2,419,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=419
+r00620,E8,A2,420,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=420
+r00621,E8,A2,421,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=421
+r00622,E8,A2,422,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=422
+r00623,E8,A2,423,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=423
+r00624,E8,A2,424,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=424
+r00625,E8,A2,425,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=425
+r00626,E8,A2,426,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=426
+r00627,E8,A2,427,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=427
+r00628,E8,A2,428,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=428
+r00629,E8,A2,429,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=429
+r00630,E8,A2,430,--arm=2 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=430
+r00631,E8,A0,401,--arm=0 --fcPeak=60 --RngRun=401
+r00632,E8,A0,402,--arm=0 --fcPeak=60 --RngRun=402
+r00633,E8,A0,403,--arm=0 --fcPeak=60 --RngRun=403
+r00634,E8,A0,404,--arm=0 --fcPeak=60 --RngRun=404
+r00635,E8,A0,405,--arm=0 --fcPeak=60 --RngRun=405
+r00636,E8,A0,406,--arm=0 --fcPeak=60 --RngRun=406
+r00637,E8,A0,407,--arm=0 --fcPeak=60 --RngRun=407
+r00638,E8,A0,408,--arm=0 --fcPeak=60 --RngRun=408
+r00639,E8,A0,409,--arm=0 --fcPeak=60 --RngRun=409
+r00640,E8,A0,410,--arm=0 --fcPeak=60 --RngRun=410
+r00641,E8,A0,411,--arm=0 --fcPeak=60 --RngRun=411
+r00642,E8,A0,412,--arm=0 --fcPeak=60 --RngRun=412
+r00643,E8,A0,413,--arm=0 --fcPeak=60 --RngRun=413
+r00644,E8,A0,414,--arm=0 --fcPeak=60 --RngRun=414
+r00645,E8,A0,415,--arm=0 --fcPeak=60 --RngRun=415
+r00646,E8,A0,416,--arm=0 --fcPeak=60 --RngRun=416
+r00647,E8,A0,417,--arm=0 --fcPeak=60 --RngRun=417
+r00648,E8,A0,418,--arm=0 --fcPeak=60 --RngRun=418
+r00649,E8,A0,419,--arm=0 --fcPeak=60 --RngRun=419
+r00650,E8,A0,420,--arm=0 --fcPeak=60 --RngRun=420
+r00651,E8,A0,421,--arm=0 --fcPeak=60 --RngRun=421
+r00652,E8,A0,422,--arm=0 --fcPeak=60 --RngRun=422
+r00653,E8,A0,423,--arm=0 --fcPeak=60 --RngRun=423
+r00654,E8,A0,424,--arm=0 --fcPeak=60 --RngRun=424
+r00655,E8,A0,425,--arm=0 --fcPeak=60 --RngRun=425
+r00656,E8,A0,426,--arm=0 --fcPeak=60 --RngRun=426
+r00657,E8,A0,427,--arm=0 --fcPeak=60 --RngRun=427
+r00658,E8,A0,428,--arm=0 --fcPeak=60 --RngRun=428
+r00659,E8,A0,429,--arm=0 --fcPeak=60 --RngRun=429
+r00660,E8,A0,430,--arm=0 --fcPeak=60 --RngRun=430
+r00661,E8,A5,401,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=401
+r00662,E8,A5,402,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=402
+r00663,E8,A5,403,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=403
+r00664,E8,A5,404,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=404
+r00665,E8,A5,405,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=405
+r00666,E8,A5,406,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=406
+r00667,E8,A5,407,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=407
+r00668,E8,A5,408,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=408
+r00669,E8,A5,409,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=409
+r00670,E8,A5,410,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=410
+r00671,E8,A5,411,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=411
+r00672,E8,A5,412,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=412
+r00673,E8,A5,413,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=413
+r00674,E8,A5,414,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=414
+r00675,E8,A5,415,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=415
+r00676,E8,A5,416,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=416
+r00677,E8,A5,417,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=417
+r00678,E8,A5,418,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=418
+r00679,E8,A5,419,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=419
+r00680,E8,A5,420,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=420
+r00681,E8,A5,421,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=421
+r00682,E8,A5,422,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=422
+r00683,E8,A5,423,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=423
+r00684,E8,A5,424,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=424
+r00685,E8,A5,425,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=425
+r00686,E8,A5,426,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=426
+r00687,E8,A5,427,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=427
+r00688,E8,A5,428,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=428
+r00689,E8,A5,429,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=429
+r00690,E8,A5,430,--arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=430
+r00691,E8,A5D,401,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=401
+r00692,E8,A5D,402,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=402
+r00693,E8,A5D,403,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=403
+r00694,E8,A5D,404,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=404
+r00695,E8,A5D,405,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=405
+r00696,E8,A5D,406,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=406
+r00697,E8,A5D,407,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=407
+r00698,E8,A5D,408,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=408
+r00699,E8,A5D,409,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=409
+r00700,E8,A5D,410,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=410
+r00701,E8,A5D,411,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=411
+r00702,E8,A5D,412,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=412
+r00703,E8,A5D,413,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=413
+r00704,E8,A5D,414,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=414
+r00705,E8,A5D,415,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=415
+r00706,E8,A5D,416,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=416
+r00707,E8,A5D,417,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=417
+r00708,E8,A5D,418,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=418
+r00709,E8,A5D,419,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=419
+r00710,E8,A5D,420,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=420
+r00711,E8,A5D,421,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=421
+r00712,E8,A5D,422,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=422
+r00713,E8,A5D,423,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=423
+r00714,E8,A5D,424,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=424
+r00715,E8,A5D,425,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=425
+r00716,E8,A5D,426,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=426
+r00717,E8,A5D,427,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=427
+r00718,E8,A5D,428,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=428
+r00719,E8,A5D,429,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=429
+r00720,E8,A5D,430,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=430
+r00721,E8,A5L,401,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=401
+r00722,E8,A5L,402,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=402
+r00723,E8,A5L,403,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=403
+r00724,E8,A5L,404,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=404
+r00725,E8,A5L,405,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=405
+r00726,E8,A5L,406,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=406
+r00727,E8,A5L,407,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=407
+r00728,E8,A5L,408,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=408
+r00729,E8,A5L,409,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=409
+r00730,E8,A5L,410,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=410
+r00731,E8,A5L,411,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=411
+r00732,E8,A5L,412,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=412
+r00733,E8,A5L,413,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=413
+r00734,E8,A5L,414,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=414
+r00735,E8,A5L,415,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=415
+r00736,E8,A5L,416,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=416
+r00737,E8,A5L,417,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=417
+r00738,E8,A5L,418,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=418
+r00739,E8,A5L,419,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=419
+r00740,E8,A5L,420,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=420
+r00741,E8,A5L,421,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=421
+r00742,E8,A5L,422,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=422
+r00743,E8,A5L,423,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=423
+r00744,E8,A5L,424,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=424
+r00745,E8,A5L,425,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=425
+r00746,E8,A5L,426,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=426
+r00747,E8,A5L,427,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=427
+r00748,E8,A5L,428,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=428
+r00749,E8,A5L,429,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=429
+r00750,E8,A5L,430,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=4 --rho=2 --tMin=5 --RngRun=430
+r00751,E8,A2,401,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=401
+r00752,E8,A2,402,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=402
+r00753,E8,A2,403,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=403
+r00754,E8,A2,404,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=404
+r00755,E8,A2,405,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=405
+r00756,E8,A2,406,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=406
+r00757,E8,A2,407,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=407
+r00758,E8,A2,408,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=408
+r00759,E8,A2,409,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=409
+r00760,E8,A2,410,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=410
+r00761,E8,A2,411,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=411
+r00762,E8,A2,412,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=412
+r00763,E8,A2,413,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=413
+r00764,E8,A2,414,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=414
+r00765,E8,A2,415,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=415
+r00766,E8,A2,416,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=416
+r00767,E8,A2,417,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=417
+r00768,E8,A2,418,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=418
+r00769,E8,A2,419,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=419
+r00770,E8,A2,420,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=420
+r00771,E8,A2,421,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=421
+r00772,E8,A2,422,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=422
+r00773,E8,A2,423,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=423
+r00774,E8,A2,424,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=424
+r00775,E8,A2,425,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=425
+r00776,E8,A2,426,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=426
+r00777,E8,A2,427,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=427
+r00778,E8,A2,428,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=428
+r00779,E8,A2,429,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=429
+r00780,E8,A2,430,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.05 --RngRun=430
+r00781,E8,A2,401,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=401
+r00782,E8,A2,402,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=402
+r00783,E8,A2,403,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=403
+r00784,E8,A2,404,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=404
+r00785,E8,A2,405,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=405
+r00786,E8,A2,406,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=406
+r00787,E8,A2,407,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=407
+r00788,E8,A2,408,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=408
+r00789,E8,A2,409,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=409
+r00790,E8,A2,410,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=410
+r00791,E8,A2,411,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=411
+r00792,E8,A2,412,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=412
+r00793,E8,A2,413,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=413
+r00794,E8,A2,414,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=414
+r00795,E8,A2,415,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=415
+r00796,E8,A2,416,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=416
+r00797,E8,A2,417,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=417
+r00798,E8,A2,418,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=418
+r00799,E8,A2,419,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=419
+r00800,E8,A2,420,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=420
+r00801,E8,A2,421,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=421
+r00802,E8,A2,422,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=422
+r00803,E8,A2,423,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=423
+r00804,E8,A2,424,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=424
+r00805,E8,A2,425,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=425
+r00806,E8,A2,426,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=426
+r00807,E8,A2,427,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=427
+r00808,E8,A2,428,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=428
+r00809,E8,A2,429,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=429
+r00810,E8,A2,430,--arm=2 --fcPeak=60 --nAtk=4 --rho=2 --rlFrac=0.1 --RngRun=430
+r00811,E8,A5,401,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=401
+r00812,E8,A5,402,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=402
+r00813,E8,A5,403,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=403
+r00814,E8,A5,404,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=404
+r00815,E8,A5,405,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=405
+r00816,E8,A5,406,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=406
+r00817,E8,A5,407,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=407
+r00818,E8,A5,408,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=408
+r00819,E8,A5,409,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=409
+r00820,E8,A5,410,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=410
+r00821,E8,A5,411,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=411
+r00822,E8,A5,412,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=412
+r00823,E8,A5,413,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=413
+r00824,E8,A5,414,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=414
+r00825,E8,A5,415,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=415
+r00826,E8,A5,416,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=416
+r00827,E8,A5,417,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=417
+r00828,E8,A5,418,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=418
+r00829,E8,A5,419,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=419
+r00830,E8,A5,420,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=420
+r00831,E8,A5,421,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=421
+r00832,E8,A5,422,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=422
+r00833,E8,A5,423,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=423
+r00834,E8,A5,424,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=424
+r00835,E8,A5,425,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=425
+r00836,E8,A5,426,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=426
+r00837,E8,A5,427,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=427
+r00838,E8,A5,428,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=428
+r00839,E8,A5,429,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=429
+r00840,E8,A5,430,--arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=430
+r00841,E8,A5D,401,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=401
+r00842,E8,A5D,402,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=402
+r00843,E8,A5D,403,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=403
+r00844,E8,A5D,404,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=404
+r00845,E8,A5D,405,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=405
+r00846,E8,A5D,406,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=406
+r00847,E8,A5D,407,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=407
+r00848,E8,A5D,408,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=408
+r00849,E8,A5D,409,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=409
+r00850,E8,A5D,410,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=410
+r00851,E8,A5D,411,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=411
+r00852,E8,A5D,412,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=412
+r00853,E8,A5D,413,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=413
+r00854,E8,A5D,414,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=414
+r00855,E8,A5D,415,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=415
+r00856,E8,A5D,416,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=416
+r00857,E8,A5D,417,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=417
+r00858,E8,A5D,418,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=418
+r00859,E8,A5D,419,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=419
+r00860,E8,A5D,420,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=420
+r00861,E8,A5D,421,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=421
+r00862,E8,A5D,422,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=422
+r00863,E8,A5D,423,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=423
+r00864,E8,A5D,424,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=424
+r00865,E8,A5D,425,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=425
+r00866,E8,A5D,426,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=426
+r00867,E8,A5D,427,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=427
+r00868,E8,A5D,428,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=428
+r00869,E8,A5D,429,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=429
+r00870,E8,A5D,430,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=430
+r00871,E8,A5L,401,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=401
+r00872,E8,A5L,402,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=402
+r00873,E8,A5L,403,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=403
+r00874,E8,A5L,404,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=404
+r00875,E8,A5L,405,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=405
+r00876,E8,A5L,406,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=406
+r00877,E8,A5L,407,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=407
+r00878,E8,A5L,408,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=408
+r00879,E8,A5L,409,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=409
+r00880,E8,A5L,410,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=410
+r00881,E8,A5L,411,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=411
+r00882,E8,A5L,412,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=412
+r00883,E8,A5L,413,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=413
+r00884,E8,A5L,414,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=414
+r00885,E8,A5L,415,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=415
+r00886,E8,A5L,416,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=416
+r00887,E8,A5L,417,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=417
+r00888,E8,A5L,418,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=418
+r00889,E8,A5L,419,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=419
+r00890,E8,A5L,420,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=420
+r00891,E8,A5L,421,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=421
+r00892,E8,A5L,422,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=422
+r00893,E8,A5L,423,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=423
+r00894,E8,A5L,424,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=424
+r00895,E8,A5L,425,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=425
+r00896,E8,A5L,426,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=426
+r00897,E8,A5L,427,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=427
+r00898,E8,A5L,428,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=428
+r00899,E8,A5L,429,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=429
+r00900,E8,A5L,430,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=8 --rho=2 --tMin=5 --RngRun=430
+r00901,E8,A2,401,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=401
+r00902,E8,A2,402,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=402
+r00903,E8,A2,403,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=403
+r00904,E8,A2,404,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=404
+r00905,E8,A2,405,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=405
+r00906,E8,A2,406,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=406
+r00907,E8,A2,407,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=407
+r00908,E8,A2,408,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=408
+r00909,E8,A2,409,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=409
+r00910,E8,A2,410,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=410
+r00911,E8,A2,411,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=411
+r00912,E8,A2,412,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=412
+r00913,E8,A2,413,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=413
+r00914,E8,A2,414,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=414
+r00915,E8,A2,415,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=415
+r00916,E8,A2,416,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=416
+r00917,E8,A2,417,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=417
+r00918,E8,A2,418,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=418
+r00919,E8,A2,419,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=419
+r00920,E8,A2,420,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=420
+r00921,E8,A2,421,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=421
+r00922,E8,A2,422,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=422
+r00923,E8,A2,423,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=423
+r00924,E8,A2,424,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=424
+r00925,E8,A2,425,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=425
+r00926,E8,A2,426,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=426
+r00927,E8,A2,427,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=427
+r00928,E8,A2,428,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=428
+r00929,E8,A2,429,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=429
+r00930,E8,A2,430,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.05 --RngRun=430
+r00931,E8,A2,401,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=401
+r00932,E8,A2,402,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=402
+r00933,E8,A2,403,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=403
+r00934,E8,A2,404,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=404
+r00935,E8,A2,405,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=405
+r00936,E8,A2,406,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=406
+r00937,E8,A2,407,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=407
+r00938,E8,A2,408,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=408
+r00939,E8,A2,409,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=409
+r00940,E8,A2,410,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=410
+r00941,E8,A2,411,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=411
+r00942,E8,A2,412,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=412
+r00943,E8,A2,413,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=413
+r00944,E8,A2,414,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=414
+r00945,E8,A2,415,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=415
+r00946,E8,A2,416,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=416
+r00947,E8,A2,417,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=417
+r00948,E8,A2,418,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=418
+r00949,E8,A2,419,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=419
+r00950,E8,A2,420,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=420
+r00951,E8,A2,421,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=421
+r00952,E8,A2,422,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=422
+r00953,E8,A2,423,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=423
+r00954,E8,A2,424,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=424
+r00955,E8,A2,425,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=425
+r00956,E8,A2,426,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=426
+r00957,E8,A2,427,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=427
+r00958,E8,A2,428,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=428
+r00959,E8,A2,429,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=429
+r00960,E8,A2,430,--arm=2 --fcPeak=60 --nAtk=8 --rho=2 --rlFrac=0.1 --RngRun=430
+r00961,E8,A5,401,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=401
+r00962,E8,A5,402,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=402
+r00963,E8,A5,403,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=403
+r00964,E8,A5,404,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=404
+r00965,E8,A5,405,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=405
+r00966,E8,A5,406,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=406
+r00967,E8,A5,407,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=407
+r00968,E8,A5,408,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=408
+r00969,E8,A5,409,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=409
+r00970,E8,A5,410,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=410
+r00971,E8,A5,411,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=411
+r00972,E8,A5,412,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=412
+r00973,E8,A5,413,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=413
+r00974,E8,A5,414,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=414
+r00975,E8,A5,415,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=415
+r00976,E8,A5,416,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=416
+r00977,E8,A5,417,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=417
+r00978,E8,A5,418,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=418
+r00979,E8,A5,419,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=419
+r00980,E8,A5,420,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=420
+r00981,E8,A5,421,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=421
+r00982,E8,A5,422,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=422
+r00983,E8,A5,423,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=423
+r00984,E8,A5,424,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=424
+r00985,E8,A5,425,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=425
+r00986,E8,A5,426,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=426
+r00987,E8,A5,427,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=427
+r00988,E8,A5,428,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=428
+r00989,E8,A5,429,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=429
+r00990,E8,A5,430,--arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=430
+r00991,E8,A5D,401,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=401
+r00992,E8,A5D,402,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=402
+r00993,E8,A5D,403,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=403
+r00994,E8,A5D,404,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=404
+r00995,E8,A5D,405,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=405
+r00996,E8,A5D,406,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=406
+r00997,E8,A5D,407,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=407
+r00998,E8,A5D,408,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=408
+r00999,E8,A5D,409,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=409
+r01000,E8,A5D,410,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=410
+r01001,E8,A5D,411,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=411
+r01002,E8,A5D,412,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=412
+r01003,E8,A5D,413,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=413
+r01004,E8,A5D,414,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=414
+r01005,E8,A5D,415,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=415
+r01006,E8,A5D,416,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=416
+r01007,E8,A5D,417,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=417
+r01008,E8,A5D,418,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=418
+r01009,E8,A5D,419,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=419
+r01010,E8,A5D,420,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=420
+r01011,E8,A5D,421,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=421
+r01012,E8,A5D,422,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=422
+r01013,E8,A5D,423,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=423
+r01014,E8,A5D,424,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=424
+r01015,E8,A5D,425,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=425
+r01016,E8,A5D,426,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=426
+r01017,E8,A5D,427,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=427
+r01018,E8,A5D,428,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=428
+r01019,E8,A5D,429,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=429
+r01020,E8,A5D,430,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=430
+r01021,E8,A5L,401,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=401
+r01022,E8,A5L,402,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=402
+r01023,E8,A5L,403,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=403
+r01024,E8,A5L,404,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=404
+r01025,E8,A5L,405,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=405
+r01026,E8,A5L,406,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=406
+r01027,E8,A5L,407,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=407
+r01028,E8,A5L,408,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=408
+r01029,E8,A5L,409,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=409
+r01030,E8,A5L,410,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=410
+r01031,E8,A5L,411,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=411
+r01032,E8,A5L,412,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=412
+r01033,E8,A5L,413,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=413
+r01034,E8,A5L,414,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=414
+r01035,E8,A5L,415,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=415
+r01036,E8,A5L,416,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=416
+r01037,E8,A5L,417,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=417
+r01038,E8,A5L,418,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=418
+r01039,E8,A5L,419,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=419
+r01040,E8,A5L,420,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=420
+r01041,E8,A5L,421,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=421
+r01042,E8,A5L,422,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=422
+r01043,E8,A5L,423,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=423
+r01044,E8,A5L,424,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=424
+r01045,E8,A5L,425,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=425
+r01046,E8,A5L,426,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=426
+r01047,E8,A5L,427,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=427
+r01048,E8,A5L,428,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=428
+r01049,E8,A5L,429,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=429
+r01050,E8,A5L,430,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=16 --rho=2 --tMin=5 --RngRun=430
+r01051,E8,A2,401,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=401
+r01052,E8,A2,402,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=402
+r01053,E8,A2,403,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=403
+r01054,E8,A2,404,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=404
+r01055,E8,A2,405,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=405
+r01056,E8,A2,406,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=406
+r01057,E8,A2,407,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=407
+r01058,E8,A2,408,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=408
+r01059,E8,A2,409,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=409
+r01060,E8,A2,410,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=410
+r01061,E8,A2,411,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=411
+r01062,E8,A2,412,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=412
+r01063,E8,A2,413,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=413
+r01064,E8,A2,414,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=414
+r01065,E8,A2,415,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=415
+r01066,E8,A2,416,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=416
+r01067,E8,A2,417,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=417
+r01068,E8,A2,418,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=418
+r01069,E8,A2,419,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=419
+r01070,E8,A2,420,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=420
+r01071,E8,A2,421,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=421
+r01072,E8,A2,422,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=422
+r01073,E8,A2,423,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=423
+r01074,E8,A2,424,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=424
+r01075,E8,A2,425,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=425
+r01076,E8,A2,426,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=426
+r01077,E8,A2,427,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=427
+r01078,E8,A2,428,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=428
+r01079,E8,A2,429,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=429
+r01080,E8,A2,430,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.05 --RngRun=430
+r01081,E8,A2,401,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=401
+r01082,E8,A2,402,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=402
+r01083,E8,A2,403,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=403
+r01084,E8,A2,404,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=404
+r01085,E8,A2,405,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=405
+r01086,E8,A2,406,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=406
+r01087,E8,A2,407,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=407
+r01088,E8,A2,408,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=408
+r01089,E8,A2,409,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=409
+r01090,E8,A2,410,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=410
+r01091,E8,A2,411,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=411
+r01092,E8,A2,412,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=412
+r01093,E8,A2,413,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=413
+r01094,E8,A2,414,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=414
+r01095,E8,A2,415,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=415
+r01096,E8,A2,416,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=416
+r01097,E8,A2,417,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=417
+r01098,E8,A2,418,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=418
+r01099,E8,A2,419,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=419
+r01100,E8,A2,420,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=420
+r01101,E8,A2,421,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=421
+r01102,E8,A2,422,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=422
+r01103,E8,A2,423,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=423
+r01104,E8,A2,424,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=424
+r01105,E8,A2,425,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=425
+r01106,E8,A2,426,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=426
+r01107,E8,A2,427,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=427
+r01108,E8,A2,428,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=428
+r01109,E8,A2,429,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=429
+r01110,E8,A2,430,--arm=2 --fcPeak=60 --nAtk=16 --rho=2 --rlFrac=0.1 --RngRun=430
+r01111,E8,A5,401,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=401
+r01112,E8,A5,402,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=402
+r01113,E8,A5,403,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=403
+r01114,E8,A5,404,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=404
+r01115,E8,A5,405,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=405
+r01116,E8,A5,406,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=406
+r01117,E8,A5,407,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=407
+r01118,E8,A5,408,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=408
+r01119,E8,A5,409,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=409
+r01120,E8,A5,410,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=410
+r01121,E8,A5,411,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=411
+r01122,E8,A5,412,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=412
+r01123,E8,A5,413,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=413
+r01124,E8,A5,414,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=414
+r01125,E8,A5,415,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=415
+r01126,E8,A5,416,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=416
+r01127,E8,A5,417,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=417
+r01128,E8,A5,418,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=418
+r01129,E8,A5,419,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=419
+r01130,E8,A5,420,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=420
+r01131,E8,A5,421,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=421
+r01132,E8,A5,422,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=422
+r01133,E8,A5,423,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=423
+r01134,E8,A5,424,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=424
+r01135,E8,A5,425,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=425
+r01136,E8,A5,426,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=426
+r01137,E8,A5,427,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=427
+r01138,E8,A5,428,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=428
+r01139,E8,A5,429,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=429
+r01140,E8,A5,430,--arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --qFrac=0.5 --rho=2 --tMin=5 --RngRun=430
+r01141,E8,A5D,401,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=401
+r01142,E8,A5D,402,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=402
+r01143,E8,A5D,403,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=403
+r01144,E8,A5D,404,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=404
+r01145,E8,A5D,405,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=405
+r01146,E8,A5D,406,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=406
+r01147,E8,A5D,407,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=407
+r01148,E8,A5D,408,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=408
+r01149,E8,A5D,409,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=409
+r01150,E8,A5D,410,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=410
+r01151,E8,A5D,411,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=411
+r01152,E8,A5D,412,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=412
+r01153,E8,A5D,413,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=413
+r01154,E8,A5D,414,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=414
+r01155,E8,A5D,415,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=415
+r01156,E8,A5D,416,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=416
+r01157,E8,A5D,417,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=417
+r01158,E8,A5D,418,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=418
+r01159,E8,A5D,419,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=419
+r01160,E8,A5D,420,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=420
+r01161,E8,A5D,421,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=421
+r01162,E8,A5D,422,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=422
+r01163,E8,A5D,423,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=423
+r01164,E8,A5D,424,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=424
+r01165,E8,A5D,425,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=425
+r01166,E8,A5D,426,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=426
+r01167,E8,A5D,427,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=427
+r01168,E8,A5D,428,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=428
+r01169,E8,A5D,429,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=429
+r01170,E8,A5D,430,--action=2 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=430
+r01171,E8,A5L,401,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=401
+r01172,E8,A5L,402,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=402
+r01173,E8,A5L,403,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=403
+r01174,E8,A5L,404,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=404
+r01175,E8,A5L,405,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=405
+r01176,E8,A5L,406,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=406
+r01177,E8,A5L,407,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=407
+r01178,E8,A5L,408,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=408
+r01179,E8,A5L,409,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=409
+r01180,E8,A5L,410,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=410
+r01181,E8,A5L,411,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=411
+r01182,E8,A5L,412,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=412
+r01183,E8,A5L,413,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=413
+r01184,E8,A5L,414,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=414
+r01185,E8,A5L,415,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=415
+r01186,E8,A5L,416,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=416
+r01187,E8,A5L,417,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=417
+r01188,E8,A5L,418,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=418
+r01189,E8,A5L,419,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=419
+r01190,E8,A5L,420,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=420
+r01191,E8,A5L,421,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=421
+r01192,E8,A5L,422,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=422
+r01193,E8,A5L,423,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=423
+r01194,E8,A5L,424,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=424
+r01195,E8,A5L,425,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=425
+r01196,E8,A5L,426,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=426
+r01197,E8,A5L,427,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=427
+r01198,E8,A5L,428,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=428
+r01199,E8,A5L,429,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=429
+r01200,E8,A5L,430,--actFrac=0.05 --action=1 --arm=5 --fcPeak=60 --kWin=1 --nAtk=32 --rho=2 --tMin=5 --RngRun=430
+r01201,E8,A2,401,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=401
+r01202,E8,A2,402,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=402
+r01203,E8,A2,403,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=403
+r01204,E8,A2,404,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=404
+r01205,E8,A2,405,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=405
+r01206,E8,A2,406,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=406
+r01207,E8,A2,407,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=407
+r01208,E8,A2,408,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=408
+r01209,E8,A2,409,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=409
+r01210,E8,A2,410,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=410
+r01211,E8,A2,411,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=411
+r01212,E8,A2,412,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=412
+r01213,E8,A2,413,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=413
+r01214,E8,A2,414,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=414
+r01215,E8,A2,415,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=415
+r01216,E8,A2,416,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=416
+r01217,E8,A2,417,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=417
+r01218,E8,A2,418,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=418
+r01219,E8,A2,419,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=419
+r01220,E8,A2,420,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=420
+r01221,E8,A2,421,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=421
+r01222,E8,A2,422,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=422
+r01223,E8,A2,423,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=423
+r01224,E8,A2,424,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=424
+r01225,E8,A2,425,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=425
+r01226,E8,A2,426,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=426
+r01227,E8,A2,427,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=427
+r01228,E8,A2,428,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=428
+r01229,E8,A2,429,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=429
+r01230,E8,A2,430,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.05 --RngRun=430
+r01231,E8,A2,401,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=401
+r01232,E8,A2,402,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=402
+r01233,E8,A2,403,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=403
+r01234,E8,A2,404,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=404
+r01235,E8,A2,405,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=405
+r01236,E8,A2,406,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=406
+r01237,E8,A2,407,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=407
+r01238,E8,A2,408,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=408
+r01239,E8,A2,409,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=409
+r01240,E8,A2,410,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=410
+r01241,E8,A2,411,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=411
+r01242,E8,A2,412,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=412
+r01243,E8,A2,413,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=413
+r01244,E8,A2,414,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=414
+r01245,E8,A2,415,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=415
+r01246,E8,A2,416,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=416
+r01247,E8,A2,417,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=417
+r01248,E8,A2,418,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=418
+r01249,E8,A2,419,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=419
+r01250,E8,A2,420,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=420
+r01251,E8,A2,421,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=421
+r01252,E8,A2,422,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=422
+r01253,E8,A2,423,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=423
+r01254,E8,A2,424,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=424
+r01255,E8,A2,425,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=425
+r01256,E8,A2,426,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=426
+r01257,E8,A2,427,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=427
+r01258,E8,A2,428,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=428
+r01259,E8,A2,429,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=429
+r01260,E8,A2,430,--arm=2 --fcPeak=60 --nAtk=32 --rho=2 --rlFrac=0.1 --RngRun=430
+r01261,E8,A0,401,--arm=0 --fcPeak=40 --RngRun=401
+r01262,E8,A0,402,--arm=0 --fcPeak=40 --RngRun=402
+r01263,E8,A0,403,--arm=0 --fcPeak=40 --RngRun=403
+r01264,E8,A0,404,--arm=0 --fcPeak=40 --RngRun=404
+r01265,E8,A0,405,--arm=0 --fcPeak=40 --RngRun=405
+r01266,E8,A0,406,--arm=0 --fcPeak=40 --RngRun=406
+r01267,E8,A0,407,--arm=0 --fcPeak=40 --RngRun=407
+r01268,E8,A0,408,--arm=0 --fcPeak=40 --RngRun=408
+r01269,E8,A0,409,--arm=0 --fcPeak=40 --RngRun=409
+r01270,E8,A0,410,--arm=0 --fcPeak=40 --RngRun=410
+r01271,E8,A0,411,--arm=0 --fcPeak=40 --RngRun=411
+r01272,E8,A0,412,--arm=0 --fcPeak=40 --RngRun=412
+r01273,E8,A0,413,--arm=0 --fcPeak=40 --RngRun=413
+r01274,E8,A0,414,--arm=0 --fcPeak=40 --RngRun=414
+r01275,E8,A0,415,--arm=0 --fcPeak=40 --RngRun=415
+r01276,E8,A0,416,--arm=0 --fcPeak=40 --RngRun=416
+r01277,E8,A0,417,--arm=0 --fcPeak=40 --RngRun=417
+r01278,E8,A0,418,--arm=0 --fcPeak=40 --RngRun=418
+r01279,E8,A0,419,--arm=0 --fcPeak=40 --RngRun=419
+r01280,E8,A0,420,--arm=0 --fcPeak=40 --RngRun=420
+r01281,E8,A0,421,--arm=0 --fcPeak=40 --RngRun=421
+r01282,E8,A0,422,--arm=0 --fcPeak=40 --RngRun=422
+r01283,E8,A0,423,--arm=0 --fcPeak=40 --RngRun=423
+r01284,E8,A0,424,--arm=0 --fcPeak=40 --RngRun=424
+r01285,E8,A0,425,--arm=0 --fcPeak=40 --RngRun=425
+r01286,E8,A0,426,--arm=0 --fcPeak=40 --RngRun=426
+r01287,E8,A0,427,--arm=0 --fcPeak=40 --RngRun=427
+r01288,E8,A0,428,--arm=0 --fcPeak=40 --RngRun=428
+r01289,E8,A0,429,--arm=0 --fcPeak=40 --RngRun=429
+r01290,E8,A0,430,--arm=0 --fcPeak=40 --RngRun=430
+r01291,E8,A4,401,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=401
+r01292,E8,A4,402,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=402
+r01293,E8,A4,403,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=403
+r01294,E8,A4,404,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=404
+r01295,E8,A4,405,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=405
+r01296,E8,A4,406,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=406
+r01297,E8,A4,407,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=407
+r01298,E8,A4,408,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=408
+r01299,E8,A4,409,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=409
+r01300,E8,A4,410,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=410
+r01301,E8,A4,411,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=411
+r01302,E8,A4,412,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=412
+r01303,E8,A4,413,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=413
+r01304,E8,A4,414,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=414
+r01305,E8,A4,415,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=415
+r01306,E8,A4,416,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=416
+r01307,E8,A4,417,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=417
+r01308,E8,A4,418,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=418
+r01309,E8,A4,419,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=419
+r01310,E8,A4,420,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=420
+r01311,E8,A4,421,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=421
+r01312,E8,A4,422,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=422
+r01313,E8,A4,423,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=423
+r01314,E8,A4,424,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=424
+r01315,E8,A4,425,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=425
+r01316,E8,A4,426,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=426
+r01317,E8,A4,427,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=427
+r01318,E8,A4,428,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=428
+r01319,E8,A4,429,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=429
+r01320,E8,A4,430,--arm=4 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=430
+r01321,E8,A6,401,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=401
+r01322,E8,A6,402,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=402
+r01323,E8,A6,403,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=403
+r01324,E8,A6,404,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=404
+r01325,E8,A6,405,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=405
+r01326,E8,A6,406,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=406
+r01327,E8,A6,407,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=407
+r01328,E8,A6,408,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=408
+r01329,E8,A6,409,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=409
+r01330,E8,A6,410,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=410
+r01331,E8,A6,411,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=411
+r01332,E8,A6,412,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=412
+r01333,E8,A6,413,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=413
+r01334,E8,A6,414,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=414
+r01335,E8,A6,415,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=415
+r01336,E8,A6,416,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=416
+r01337,E8,A6,417,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=417
+r01338,E8,A6,418,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=418
+r01339,E8,A6,419,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=419
+r01340,E8,A6,420,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=420
+r01341,E8,A6,421,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=421
+r01342,E8,A6,422,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=422
+r01343,E8,A6,423,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=423
+r01344,E8,A6,424,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=424
+r01345,E8,A6,425,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=425
+r01346,E8,A6,426,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=426
+r01347,E8,A6,427,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=427
+r01348,E8,A6,428,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=428
+r01349,E8,A6,429,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=429
+r01350,E8,A6,430,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=430
+r01351,E8,A6D,401,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=401
+r01352,E8,A6D,402,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=402
+r01353,E8,A6D,403,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=403
+r01354,E8,A6D,404,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=404
+r01355,E8,A6D,405,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=405
+r01356,E8,A6D,406,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=406
+r01357,E8,A6D,407,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=407
+r01358,E8,A6D,408,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=408
+r01359,E8,A6D,409,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=409
+r01360,E8,A6D,410,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=410
+r01361,E8,A6D,411,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=411
+r01362,E8,A6D,412,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=412
+r01363,E8,A6D,413,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=413
+r01364,E8,A6D,414,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=414
+r01365,E8,A6D,415,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=415
+r01366,E8,A6D,416,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=416
+r01367,E8,A6D,417,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=417
+r01368,E8,A6D,418,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=418
+r01369,E8,A6D,419,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=419
+r01370,E8,A6D,420,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=420
+r01371,E8,A6D,421,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=421
+r01372,E8,A6D,422,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=422
+r01373,E8,A6D,423,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=423
+r01374,E8,A6D,424,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=424
+r01375,E8,A6D,425,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=425
+r01376,E8,A6D,426,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=426
+r01377,E8,A6D,427,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=427
+r01378,E8,A6D,428,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=428
+r01379,E8,A6D,429,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=429
+r01380,E8,A6D,430,--action=2 --arm=6 --fcPeak=40 --rho=0 --RngRun=430
+r01381,E8,A6L,401,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=401
+r01382,E8,A6L,402,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=402
+r01383,E8,A6L,403,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=403
+r01384,E8,A6L,404,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=404
+r01385,E8,A6L,405,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=405
+r01386,E8,A6L,406,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=406
+r01387,E8,A6L,407,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=407
+r01388,E8,A6L,408,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=408
+r01389,E8,A6L,409,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=409
+r01390,E8,A6L,410,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=410
+r01391,E8,A6L,411,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=411
+r01392,E8,A6L,412,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=412
+r01393,E8,A6L,413,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=413
+r01394,E8,A6L,414,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=414
+r01395,E8,A6L,415,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=415
+r01396,E8,A6L,416,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=416
+r01397,E8,A6L,417,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=417
+r01398,E8,A6L,418,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=418
+r01399,E8,A6L,419,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=419
+r01400,E8,A6L,420,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=420
+r01401,E8,A6L,421,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=421
+r01402,E8,A6L,422,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=422
+r01403,E8,A6L,423,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=423
+r01404,E8,A6L,424,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=424
+r01405,E8,A6L,425,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=425
+r01406,E8,A6L,426,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=426
+r01407,E8,A6L,427,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=427
+r01408,E8,A6L,428,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=428
+r01409,E8,A6L,429,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=429
+r01410,E8,A6L,430,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=0 --RngRun=430
+r01411,E8,A6,401,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=401
+r01412,E8,A6,402,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=402
+r01413,E8,A6,403,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=403
+r01414,E8,A6,404,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=404
+r01415,E8,A6,405,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=405
+r01416,E8,A6,406,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=406
+r01417,E8,A6,407,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=407
+r01418,E8,A6,408,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=408
+r01419,E8,A6,409,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=409
+r01420,E8,A6,410,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=410
+r01421,E8,A6,411,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=411
+r01422,E8,A6,412,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=412
+r01423,E8,A6,413,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=413
+r01424,E8,A6,414,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=414
+r01425,E8,A6,415,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=415
+r01426,E8,A6,416,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=416
+r01427,E8,A6,417,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=417
+r01428,E8,A6,418,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=418
+r01429,E8,A6,419,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=419
+r01430,E8,A6,420,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=420
+r01431,E8,A6,421,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=421
+r01432,E8,A6,422,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=422
+r01433,E8,A6,423,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=423
+r01434,E8,A6,424,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=424
+r01435,E8,A6,425,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=425
+r01436,E8,A6,426,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=426
+r01437,E8,A6,427,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=427
+r01438,E8,A6,428,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=428
+r01439,E8,A6,429,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=429
+r01440,E8,A6,430,--arm=6 --fcPeak=40 --qFrac=0.5 --rho=2 --RngRun=430
+r01441,E8,A6D,401,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=401
+r01442,E8,A6D,402,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=402
+r01443,E8,A6D,403,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=403
+r01444,E8,A6D,404,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=404
+r01445,E8,A6D,405,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=405
+r01446,E8,A6D,406,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=406
+r01447,E8,A6D,407,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=407
+r01448,E8,A6D,408,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=408
+r01449,E8,A6D,409,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=409
+r01450,E8,A6D,410,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=410
+r01451,E8,A6D,411,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=411
+r01452,E8,A6D,412,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=412
+r01453,E8,A6D,413,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=413
+r01454,E8,A6D,414,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=414
+r01455,E8,A6D,415,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=415
+r01456,E8,A6D,416,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=416
+r01457,E8,A6D,417,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=417
+r01458,E8,A6D,418,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=418
+r01459,E8,A6D,419,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=419
+r01460,E8,A6D,420,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=420
+r01461,E8,A6D,421,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=421
+r01462,E8,A6D,422,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=422
+r01463,E8,A6D,423,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=423
+r01464,E8,A6D,424,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=424
+r01465,E8,A6D,425,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=425
+r01466,E8,A6D,426,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=426
+r01467,E8,A6D,427,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=427
+r01468,E8,A6D,428,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=428
+r01469,E8,A6D,429,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=429
+r01470,E8,A6D,430,--action=2 --arm=6 --fcPeak=40 --rho=2 --RngRun=430
+r01471,E8,A6L,401,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=401
+r01472,E8,A6L,402,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=402
+r01473,E8,A6L,403,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=403
+r01474,E8,A6L,404,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=404
+r01475,E8,A6L,405,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=405
+r01476,E8,A6L,406,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=406
+r01477,E8,A6L,407,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=407
+r01478,E8,A6L,408,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=408
+r01479,E8,A6L,409,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=409
+r01480,E8,A6L,410,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=410
+r01481,E8,A6L,411,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=411
+r01482,E8,A6L,412,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=412
+r01483,E8,A6L,413,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=413
+r01484,E8,A6L,414,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=414
+r01485,E8,A6L,415,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=415
+r01486,E8,A6L,416,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=416
+r01487,E8,A6L,417,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=417
+r01488,E8,A6L,418,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=418
+r01489,E8,A6L,419,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=419
+r01490,E8,A6L,420,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=420
+r01491,E8,A6L,421,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=421
+r01492,E8,A6L,422,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=422
+r01493,E8,A6L,423,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=423
+r01494,E8,A6L,424,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=424
+r01495,E8,A6L,425,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=425
+r01496,E8,A6L,426,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=426
+r01497,E8,A6L,427,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=427
+r01498,E8,A6L,428,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=428
+r01499,E8,A6L,429,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=429
+r01500,E8,A6L,430,--actFrac=0.05 --action=1 --arm=6 --fcPeak=40 --rho=2 --RngRun=430
+r01501,E8,A6R,401,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=401
+r01502,E8,A6R,402,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=402
+r01503,E8,A6R,403,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=403
+r01504,E8,A6R,404,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=404
+r01505,E8,A6R,405,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=405
+r01506,E8,A6R,406,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=406
+r01507,E8,A6R,407,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=407
+r01508,E8,A6R,408,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=408
+r01509,E8,A6R,409,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=409
+r01510,E8,A6R,410,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=410
+r01511,E8,A6R,411,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=411
+r01512,E8,A6R,412,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=412
+r01513,E8,A6R,413,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=413
+r01514,E8,A6R,414,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=414
+r01515,E8,A6R,415,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=415
+r01516,E8,A6R,416,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=416
+r01517,E8,A6R,417,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=417
+r01518,E8,A6R,418,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=418
+r01519,E8,A6R,419,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=419
+r01520,E8,A6R,420,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=420
+r01521,E8,A6R,421,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=421
+r01522,E8,A6R,422,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=422
+r01523,E8,A6R,423,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=423
+r01524,E8,A6R,424,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=424
+r01525,E8,A6R,425,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=425
+r01526,E8,A6R,426,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=426
+r01527,E8,A6R,427,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=427
+r01528,E8,A6R,428,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=428
+r01529,E8,A6R,429,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=429
+r01530,E8,A6R,430,--arm=6 --confirm=1000000 --fcPeak=40 --qFrac=0.5 --rho=0 --RngRun=430
+r01531,E8,A6RL,401,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=401
+r01532,E8,A6RL,402,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=402
+r01533,E8,A6RL,403,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=403
+r01534,E8,A6RL,404,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=404
+r01535,E8,A6RL,405,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=405
+r01536,E8,A6RL,406,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=406
+r01537,E8,A6RL,407,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=407
+r01538,E8,A6RL,408,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=408
+r01539,E8,A6RL,409,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=409
+r01540,E8,A6RL,410,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=410
+r01541,E8,A6RL,411,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=411
+r01542,E8,A6RL,412,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=412
+r01543,E8,A6RL,413,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=413
+r01544,E8,A6RL,414,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=414
+r01545,E8,A6RL,415,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=415
+r01546,E8,A6RL,416,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=416
+r01547,E8,A6RL,417,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=417
+r01548,E8,A6RL,418,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=418
+r01549,E8,A6RL,419,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=419
+r01550,E8,A6RL,420,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=420
+r01551,E8,A6RL,421,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=421
+r01552,E8,A6RL,422,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=422
+r01553,E8,A6RL,423,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=423
+r01554,E8,A6RL,424,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=424
+r01555,E8,A6RL,425,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=425
+r01556,E8,A6RL,426,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=426
+r01557,E8,A6RL,427,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=427
+r01558,E8,A6RL,428,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=428
+r01559,E8,A6RL,429,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=429
+r01560,E8,A6RL,430,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=430
+r01561,E8,A6RD,401,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=401
+r01562,E8,A6RD,402,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=402
+r01563,E8,A6RD,403,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=403
+r01564,E8,A6RD,404,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=404
+r01565,E8,A6RD,405,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=405
+r01566,E8,A6RD,406,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=406
+r01567,E8,A6RD,407,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=407
+r01568,E8,A6RD,408,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=408
+r01569,E8,A6RD,409,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=409
+r01570,E8,A6RD,410,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=410
+r01571,E8,A6RD,411,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=411
+r01572,E8,A6RD,412,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=412
+r01573,E8,A6RD,413,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=413
+r01574,E8,A6RD,414,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=414
+r01575,E8,A6RD,415,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=415
+r01576,E8,A6RD,416,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=416
+r01577,E8,A6RD,417,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=417
+r01578,E8,A6RD,418,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=418
+r01579,E8,A6RD,419,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=419
+r01580,E8,A6RD,420,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=420
+r01581,E8,A6RD,421,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=421
+r01582,E8,A6RD,422,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=422
+r01583,E8,A6RD,423,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=423
+r01584,E8,A6RD,424,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=424
+r01585,E8,A6RD,425,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=425
+r01586,E8,A6RD,426,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=426
+r01587,E8,A6RD,427,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=427
+r01588,E8,A6RD,428,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=428
+r01589,E8,A6RD,429,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=429
+r01590,E8,A6RD,430,--action=2 --arm=6 --confirm=1000000 --fcPeak=40 --rho=0 --RngRun=430
+r01591,E8,A4,401,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=401
+r01592,E8,A4,402,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=402
+r01593,E8,A4,403,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=403
+r01594,E8,A4,404,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=404
+r01595,E8,A4,405,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=405
+r01596,E8,A4,406,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=406
+r01597,E8,A4,407,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=407
+r01598,E8,A4,408,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=408
+r01599,E8,A4,409,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=409
+r01600,E8,A4,410,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=410
+r01601,E8,A4,411,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=411
+r01602,E8,A4,412,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=412
+r01603,E8,A4,413,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=413
+r01604,E8,A4,414,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=414
+r01605,E8,A4,415,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=415
+r01606,E8,A4,416,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=416
+r01607,E8,A4,417,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=417
+r01608,E8,A4,418,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=418
+r01609,E8,A4,419,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=419
+r01610,E8,A4,420,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=420
+r01611,E8,A4,421,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=421
+r01612,E8,A4,422,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=422
+r01613,E8,A4,423,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=423
+r01614,E8,A4,424,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=424
+r01615,E8,A4,425,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=425
+r01616,E8,A4,426,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=426
+r01617,E8,A4,427,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=427
+r01618,E8,A4,428,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=428
+r01619,E8,A4,429,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=429
+r01620,E8,A4,430,--arm=4 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=430
+r01621,E8,A6,401,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=401
+r01622,E8,A6,402,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=402
+r01623,E8,A6,403,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=403
+r01624,E8,A6,404,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=404
+r01625,E8,A6,405,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=405
+r01626,E8,A6,406,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=406
+r01627,E8,A6,407,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=407
+r01628,E8,A6,408,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=408
+r01629,E8,A6,409,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=409
+r01630,E8,A6,410,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=410
+r01631,E8,A6,411,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=411
+r01632,E8,A6,412,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=412
+r01633,E8,A6,413,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=413
+r01634,E8,A6,414,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=414
+r01635,E8,A6,415,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=415
+r01636,E8,A6,416,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=416
+r01637,E8,A6,417,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=417
+r01638,E8,A6,418,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=418
+r01639,E8,A6,419,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=419
+r01640,E8,A6,420,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=420
+r01641,E8,A6,421,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=421
+r01642,E8,A6,422,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=422
+r01643,E8,A6,423,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=423
+r01644,E8,A6,424,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=424
+r01645,E8,A6,425,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=425
+r01646,E8,A6,426,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=426
+r01647,E8,A6,427,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=427
+r01648,E8,A6,428,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=428
+r01649,E8,A6,429,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=429
+r01650,E8,A6,430,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=430
+r01651,E8,A6D,401,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=401
+r01652,E8,A6D,402,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=402
+r01653,E8,A6D,403,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=403
+r01654,E8,A6D,404,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=404
+r01655,E8,A6D,405,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=405
+r01656,E8,A6D,406,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=406
+r01657,E8,A6D,407,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=407
+r01658,E8,A6D,408,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=408
+r01659,E8,A6D,409,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=409
+r01660,E8,A6D,410,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=410
+r01661,E8,A6D,411,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=411
+r01662,E8,A6D,412,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=412
+r01663,E8,A6D,413,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=413
+r01664,E8,A6D,414,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=414
+r01665,E8,A6D,415,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=415
+r01666,E8,A6D,416,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=416
+r01667,E8,A6D,417,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=417
+r01668,E8,A6D,418,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=418
+r01669,E8,A6D,419,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=419
+r01670,E8,A6D,420,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=420
+r01671,E8,A6D,421,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=421
+r01672,E8,A6D,422,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=422
+r01673,E8,A6D,423,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=423
+r01674,E8,A6D,424,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=424
+r01675,E8,A6D,425,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=425
+r01676,E8,A6D,426,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=426
+r01677,E8,A6D,427,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=427
+r01678,E8,A6D,428,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=428
+r01679,E8,A6D,429,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=429
+r01680,E8,A6D,430,--action=2 --arm=6 --fcPeak=60 --rho=0 --RngRun=430
+r01681,E8,A6L,401,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=401
+r01682,E8,A6L,402,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=402
+r01683,E8,A6L,403,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=403
+r01684,E8,A6L,404,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=404
+r01685,E8,A6L,405,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=405
+r01686,E8,A6L,406,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=406
+r01687,E8,A6L,407,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=407
+r01688,E8,A6L,408,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=408
+r01689,E8,A6L,409,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=409
+r01690,E8,A6L,410,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=410
+r01691,E8,A6L,411,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=411
+r01692,E8,A6L,412,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=412
+r01693,E8,A6L,413,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=413
+r01694,E8,A6L,414,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=414
+r01695,E8,A6L,415,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=415
+r01696,E8,A6L,416,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=416
+r01697,E8,A6L,417,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=417
+r01698,E8,A6L,418,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=418
+r01699,E8,A6L,419,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=419
+r01700,E8,A6L,420,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=420
+r01701,E8,A6L,421,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=421
+r01702,E8,A6L,422,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=422
+r01703,E8,A6L,423,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=423
+r01704,E8,A6L,424,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=424
+r01705,E8,A6L,425,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=425
+r01706,E8,A6L,426,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=426
+r01707,E8,A6L,427,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=427
+r01708,E8,A6L,428,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=428
+r01709,E8,A6L,429,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=429
+r01710,E8,A6L,430,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=0 --RngRun=430
+r01711,E8,A6,401,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=401
+r01712,E8,A6,402,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=402
+r01713,E8,A6,403,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=403
+r01714,E8,A6,404,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=404
+r01715,E8,A6,405,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=405
+r01716,E8,A6,406,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=406
+r01717,E8,A6,407,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=407
+r01718,E8,A6,408,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=408
+r01719,E8,A6,409,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=409
+r01720,E8,A6,410,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=410
+r01721,E8,A6,411,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=411
+r01722,E8,A6,412,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=412
+r01723,E8,A6,413,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=413
+r01724,E8,A6,414,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=414
+r01725,E8,A6,415,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=415
+r01726,E8,A6,416,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=416
+r01727,E8,A6,417,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=417
+r01728,E8,A6,418,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=418
+r01729,E8,A6,419,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=419
+r01730,E8,A6,420,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=420
+r01731,E8,A6,421,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=421
+r01732,E8,A6,422,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=422
+r01733,E8,A6,423,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=423
+r01734,E8,A6,424,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=424
+r01735,E8,A6,425,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=425
+r01736,E8,A6,426,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=426
+r01737,E8,A6,427,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=427
+r01738,E8,A6,428,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=428
+r01739,E8,A6,429,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=429
+r01740,E8,A6,430,--arm=6 --fcPeak=60 --qFrac=0.5 --rho=2 --RngRun=430
+r01741,E8,A6D,401,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=401
+r01742,E8,A6D,402,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=402
+r01743,E8,A6D,403,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=403
+r01744,E8,A6D,404,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=404
+r01745,E8,A6D,405,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=405
+r01746,E8,A6D,406,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=406
+r01747,E8,A6D,407,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=407
+r01748,E8,A6D,408,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=408
+r01749,E8,A6D,409,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=409
+r01750,E8,A6D,410,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=410
+r01751,E8,A6D,411,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=411
+r01752,E8,A6D,412,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=412
+r01753,E8,A6D,413,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=413
+r01754,E8,A6D,414,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=414
+r01755,E8,A6D,415,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=415
+r01756,E8,A6D,416,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=416
+r01757,E8,A6D,417,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=417
+r01758,E8,A6D,418,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=418
+r01759,E8,A6D,419,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=419
+r01760,E8,A6D,420,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=420
+r01761,E8,A6D,421,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=421
+r01762,E8,A6D,422,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=422
+r01763,E8,A6D,423,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=423
+r01764,E8,A6D,424,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=424
+r01765,E8,A6D,425,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=425
+r01766,E8,A6D,426,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=426
+r01767,E8,A6D,427,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=427
+r01768,E8,A6D,428,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=428
+r01769,E8,A6D,429,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=429
+r01770,E8,A6D,430,--action=2 --arm=6 --fcPeak=60 --rho=2 --RngRun=430
+r01771,E8,A6L,401,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=401
+r01772,E8,A6L,402,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=402
+r01773,E8,A6L,403,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=403
+r01774,E8,A6L,404,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=404
+r01775,E8,A6L,405,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=405
+r01776,E8,A6L,406,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=406
+r01777,E8,A6L,407,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=407
+r01778,E8,A6L,408,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=408
+r01779,E8,A6L,409,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=409
+r01780,E8,A6L,410,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=410
+r01781,E8,A6L,411,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=411
+r01782,E8,A6L,412,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=412
+r01783,E8,A6L,413,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=413
+r01784,E8,A6L,414,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=414
+r01785,E8,A6L,415,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=415
+r01786,E8,A6L,416,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=416
+r01787,E8,A6L,417,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=417
+r01788,E8,A6L,418,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=418
+r01789,E8,A6L,419,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=419
+r01790,E8,A6L,420,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=420
+r01791,E8,A6L,421,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=421
+r01792,E8,A6L,422,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=422
+r01793,E8,A6L,423,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=423
+r01794,E8,A6L,424,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=424
+r01795,E8,A6L,425,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=425
+r01796,E8,A6L,426,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=426
+r01797,E8,A6L,427,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=427
+r01798,E8,A6L,428,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=428
+r01799,E8,A6L,429,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=429
+r01800,E8,A6L,430,--actFrac=0.05 --action=1 --arm=6 --fcPeak=60 --rho=2 --RngRun=430
+r01801,E8,A6R,401,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=401
+r01802,E8,A6R,402,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=402
+r01803,E8,A6R,403,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=403
+r01804,E8,A6R,404,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=404
+r01805,E8,A6R,405,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=405
+r01806,E8,A6R,406,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=406
+r01807,E8,A6R,407,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=407
+r01808,E8,A6R,408,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=408
+r01809,E8,A6R,409,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=409
+r01810,E8,A6R,410,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=410
+r01811,E8,A6R,411,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=411
+r01812,E8,A6R,412,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=412
+r01813,E8,A6R,413,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=413
+r01814,E8,A6R,414,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=414
+r01815,E8,A6R,415,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=415
+r01816,E8,A6R,416,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=416
+r01817,E8,A6R,417,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=417
+r01818,E8,A6R,418,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=418
+r01819,E8,A6R,419,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=419
+r01820,E8,A6R,420,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=420
+r01821,E8,A6R,421,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=421
+r01822,E8,A6R,422,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=422
+r01823,E8,A6R,423,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=423
+r01824,E8,A6R,424,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=424
+r01825,E8,A6R,425,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=425
+r01826,E8,A6R,426,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=426
+r01827,E8,A6R,427,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=427
+r01828,E8,A6R,428,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=428
+r01829,E8,A6R,429,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=429
+r01830,E8,A6R,430,--arm=6 --confirm=1000000 --fcPeak=60 --qFrac=0.5 --rho=0 --RngRun=430
+r01831,E8,A6RL,401,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=401
+r01832,E8,A6RL,402,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=402
+r01833,E8,A6RL,403,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=403
+r01834,E8,A6RL,404,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=404
+r01835,E8,A6RL,405,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=405
+r01836,E8,A6RL,406,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=406
+r01837,E8,A6RL,407,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=407
+r01838,E8,A6RL,408,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=408
+r01839,E8,A6RL,409,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=409
+r01840,E8,A6RL,410,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=410
+r01841,E8,A6RL,411,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=411
+r01842,E8,A6RL,412,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=412
+r01843,E8,A6RL,413,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=413
+r01844,E8,A6RL,414,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=414
+r01845,E8,A6RL,415,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=415
+r01846,E8,A6RL,416,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=416
+r01847,E8,A6RL,417,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=417
+r01848,E8,A6RL,418,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=418
+r01849,E8,A6RL,419,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=419
+r01850,E8,A6RL,420,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=420
+r01851,E8,A6RL,421,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=421
+r01852,E8,A6RL,422,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=422
+r01853,E8,A6RL,423,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=423
+r01854,E8,A6RL,424,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=424
+r01855,E8,A6RL,425,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=425
+r01856,E8,A6RL,426,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=426
+r01857,E8,A6RL,427,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=427
+r01858,E8,A6RL,428,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=428
+r01859,E8,A6RL,429,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=429
+r01860,E8,A6RL,430,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=430
+r01861,E8,A6RD,401,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=401
+r01862,E8,A6RD,402,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=402
+r01863,E8,A6RD,403,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=403
+r01864,E8,A6RD,404,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=404
+r01865,E8,A6RD,405,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=405
+r01866,E8,A6RD,406,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=406
+r01867,E8,A6RD,407,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=407
+r01868,E8,A6RD,408,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=408
+r01869,E8,A6RD,409,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=409
+r01870,E8,A6RD,410,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=410
+r01871,E8,A6RD,411,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=411
+r01872,E8,A6RD,412,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=412
+r01873,E8,A6RD,413,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=413
+r01874,E8,A6RD,414,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=414
+r01875,E8,A6RD,415,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=415
+r01876,E8,A6RD,416,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=416
+r01877,E8,A6RD,417,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=417
+r01878,E8,A6RD,418,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=418
+r01879,E8,A6RD,419,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=419
+r01880,E8,A6RD,420,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=420
+r01881,E8,A6RD,421,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=421
+r01882,E8,A6RD,422,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=422
+r01883,E8,A6RD,423,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=423
+r01884,E8,A6RD,424,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=424
+r01885,E8,A6RD,425,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=425
+r01886,E8,A6RD,426,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=426
+r01887,E8,A6RD,427,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=427
+r01888,E8,A6RD,428,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=428
+r01889,E8,A6RD,429,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=429
+r01890,E8,A6RD,430,--action=2 --arm=6 --confirm=1000000 --fcPeak=60 --rho=0 --RngRun=430
+r01891,E8,A0,401,--arm=0 --fcPeak=80 --RngRun=401
+r01892,E8,A0,402,--arm=0 --fcPeak=80 --RngRun=402
+r01893,E8,A0,403,--arm=0 --fcPeak=80 --RngRun=403
+r01894,E8,A0,404,--arm=0 --fcPeak=80 --RngRun=404
+r01895,E8,A0,405,--arm=0 --fcPeak=80 --RngRun=405
+r01896,E8,A0,406,--arm=0 --fcPeak=80 --RngRun=406
+r01897,E8,A0,407,--arm=0 --fcPeak=80 --RngRun=407
+r01898,E8,A0,408,--arm=0 --fcPeak=80 --RngRun=408
+r01899,E8,A0,409,--arm=0 --fcPeak=80 --RngRun=409
+r01900,E8,A0,410,--arm=0 --fcPeak=80 --RngRun=410
+r01901,E8,A0,411,--arm=0 --fcPeak=80 --RngRun=411
+r01902,E8,A0,412,--arm=0 --fcPeak=80 --RngRun=412
+r01903,E8,A0,413,--arm=0 --fcPeak=80 --RngRun=413
+r01904,E8,A0,414,--arm=0 --fcPeak=80 --RngRun=414
+r01905,E8,A0,415,--arm=0 --fcPeak=80 --RngRun=415
+r01906,E8,A0,416,--arm=0 --fcPeak=80 --RngRun=416
+r01907,E8,A0,417,--arm=0 --fcPeak=80 --RngRun=417
+r01908,E8,A0,418,--arm=0 --fcPeak=80 --RngRun=418
+r01909,E8,A0,419,--arm=0 --fcPeak=80 --RngRun=419
+r01910,E8,A0,420,--arm=0 --fcPeak=80 --RngRun=420
+r01911,E8,A0,421,--arm=0 --fcPeak=80 --RngRun=421
+r01912,E8,A0,422,--arm=0 --fcPeak=80 --RngRun=422
+r01913,E8,A0,423,--arm=0 --fcPeak=80 --RngRun=423
+r01914,E8,A0,424,--arm=0 --fcPeak=80 --RngRun=424
+r01915,E8,A0,425,--arm=0 --fcPeak=80 --RngRun=425
+r01916,E8,A0,426,--arm=0 --fcPeak=80 --RngRun=426
+r01917,E8,A0,427,--arm=0 --fcPeak=80 --RngRun=427
+r01918,E8,A0,428,--arm=0 --fcPeak=80 --RngRun=428
+r01919,E8,A0,429,--arm=0 --fcPeak=80 --RngRun=429
+r01920,E8,A0,430,--arm=0 --fcPeak=80 --RngRun=430
+r01921,E8,A4,401,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=401
+r01922,E8,A4,402,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=402
+r01923,E8,A4,403,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=403
+r01924,E8,A4,404,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=404
+r01925,E8,A4,405,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=405
+r01926,E8,A4,406,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=406
+r01927,E8,A4,407,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=407
+r01928,E8,A4,408,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=408
+r01929,E8,A4,409,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=409
+r01930,E8,A4,410,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=410
+r01931,E8,A4,411,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=411
+r01932,E8,A4,412,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=412
+r01933,E8,A4,413,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=413
+r01934,E8,A4,414,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=414
+r01935,E8,A4,415,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=415
+r01936,E8,A4,416,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=416
+r01937,E8,A4,417,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=417
+r01938,E8,A4,418,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=418
+r01939,E8,A4,419,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=419
+r01940,E8,A4,420,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=420
+r01941,E8,A4,421,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=421
+r01942,E8,A4,422,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=422
+r01943,E8,A4,423,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=423
+r01944,E8,A4,424,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=424
+r01945,E8,A4,425,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=425
+r01946,E8,A4,426,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=426
+r01947,E8,A4,427,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=427
+r01948,E8,A4,428,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=428
+r01949,E8,A4,429,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=429
+r01950,E8,A4,430,--arm=4 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=430
+r01951,E8,A6,401,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=401
+r01952,E8,A6,402,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=402
+r01953,E8,A6,403,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=403
+r01954,E8,A6,404,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=404
+r01955,E8,A6,405,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=405
+r01956,E8,A6,406,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=406
+r01957,E8,A6,407,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=407
+r01958,E8,A6,408,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=408
+r01959,E8,A6,409,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=409
+r01960,E8,A6,410,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=410
+r01961,E8,A6,411,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=411
+r01962,E8,A6,412,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=412
+r01963,E8,A6,413,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=413
+r01964,E8,A6,414,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=414
+r01965,E8,A6,415,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=415
+r01966,E8,A6,416,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=416
+r01967,E8,A6,417,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=417
+r01968,E8,A6,418,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=418
+r01969,E8,A6,419,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=419
+r01970,E8,A6,420,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=420
+r01971,E8,A6,421,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=421
+r01972,E8,A6,422,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=422
+r01973,E8,A6,423,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=423
+r01974,E8,A6,424,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=424
+r01975,E8,A6,425,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=425
+r01976,E8,A6,426,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=426
+r01977,E8,A6,427,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=427
+r01978,E8,A6,428,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=428
+r01979,E8,A6,429,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=429
+r01980,E8,A6,430,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=430
+r01981,E8,A6D,401,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=401
+r01982,E8,A6D,402,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=402
+r01983,E8,A6D,403,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=403
+r01984,E8,A6D,404,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=404
+r01985,E8,A6D,405,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=405
+r01986,E8,A6D,406,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=406
+r01987,E8,A6D,407,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=407
+r01988,E8,A6D,408,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=408
+r01989,E8,A6D,409,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=409
+r01990,E8,A6D,410,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=410
+r01991,E8,A6D,411,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=411
+r01992,E8,A6D,412,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=412
+r01993,E8,A6D,413,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=413
+r01994,E8,A6D,414,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=414
+r01995,E8,A6D,415,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=415
+r01996,E8,A6D,416,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=416
+r01997,E8,A6D,417,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=417
+r01998,E8,A6D,418,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=418
+r01999,E8,A6D,419,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=419
+r02000,E8,A6D,420,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=420
+r02001,E8,A6D,421,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=421
+r02002,E8,A6D,422,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=422
+r02003,E8,A6D,423,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=423
+r02004,E8,A6D,424,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=424
+r02005,E8,A6D,425,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=425
+r02006,E8,A6D,426,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=426
+r02007,E8,A6D,427,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=427
+r02008,E8,A6D,428,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=428
+r02009,E8,A6D,429,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=429
+r02010,E8,A6D,430,--action=2 --arm=6 --fcPeak=80 --rho=0 --RngRun=430
+r02011,E8,A6L,401,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=401
+r02012,E8,A6L,402,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=402
+r02013,E8,A6L,403,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=403
+r02014,E8,A6L,404,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=404
+r02015,E8,A6L,405,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=405
+r02016,E8,A6L,406,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=406
+r02017,E8,A6L,407,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=407
+r02018,E8,A6L,408,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=408
+r02019,E8,A6L,409,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=409
+r02020,E8,A6L,410,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=410
+r02021,E8,A6L,411,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=411
+r02022,E8,A6L,412,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=412
+r02023,E8,A6L,413,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=413
+r02024,E8,A6L,414,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=414
+r02025,E8,A6L,415,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=415
+r02026,E8,A6L,416,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=416
+r02027,E8,A6L,417,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=417
+r02028,E8,A6L,418,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=418
+r02029,E8,A6L,419,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=419
+r02030,E8,A6L,420,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=420
+r02031,E8,A6L,421,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=421
+r02032,E8,A6L,422,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=422
+r02033,E8,A6L,423,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=423
+r02034,E8,A6L,424,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=424
+r02035,E8,A6L,425,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=425
+r02036,E8,A6L,426,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=426
+r02037,E8,A6L,427,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=427
+r02038,E8,A6L,428,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=428
+r02039,E8,A6L,429,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=429
+r02040,E8,A6L,430,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=0 --RngRun=430
+r02041,E8,A6,401,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=401
+r02042,E8,A6,402,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=402
+r02043,E8,A6,403,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=403
+r02044,E8,A6,404,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=404
+r02045,E8,A6,405,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=405
+r02046,E8,A6,406,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=406
+r02047,E8,A6,407,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=407
+r02048,E8,A6,408,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=408
+r02049,E8,A6,409,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=409
+r02050,E8,A6,410,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=410
+r02051,E8,A6,411,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=411
+r02052,E8,A6,412,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=412
+r02053,E8,A6,413,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=413
+r02054,E8,A6,414,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=414
+r02055,E8,A6,415,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=415
+r02056,E8,A6,416,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=416
+r02057,E8,A6,417,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=417
+r02058,E8,A6,418,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=418
+r02059,E8,A6,419,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=419
+r02060,E8,A6,420,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=420
+r02061,E8,A6,421,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=421
+r02062,E8,A6,422,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=422
+r02063,E8,A6,423,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=423
+r02064,E8,A6,424,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=424
+r02065,E8,A6,425,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=425
+r02066,E8,A6,426,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=426
+r02067,E8,A6,427,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=427
+r02068,E8,A6,428,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=428
+r02069,E8,A6,429,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=429
+r02070,E8,A6,430,--arm=6 --fcPeak=80 --qFrac=0.5 --rho=2 --RngRun=430
+r02071,E8,A6D,401,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=401
+r02072,E8,A6D,402,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=402
+r02073,E8,A6D,403,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=403
+r02074,E8,A6D,404,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=404
+r02075,E8,A6D,405,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=405
+r02076,E8,A6D,406,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=406
+r02077,E8,A6D,407,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=407
+r02078,E8,A6D,408,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=408
+r02079,E8,A6D,409,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=409
+r02080,E8,A6D,410,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=410
+r02081,E8,A6D,411,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=411
+r02082,E8,A6D,412,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=412
+r02083,E8,A6D,413,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=413
+r02084,E8,A6D,414,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=414
+r02085,E8,A6D,415,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=415
+r02086,E8,A6D,416,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=416
+r02087,E8,A6D,417,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=417
+r02088,E8,A6D,418,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=418
+r02089,E8,A6D,419,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=419
+r02090,E8,A6D,420,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=420
+r02091,E8,A6D,421,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=421
+r02092,E8,A6D,422,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=422
+r02093,E8,A6D,423,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=423
+r02094,E8,A6D,424,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=424
+r02095,E8,A6D,425,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=425
+r02096,E8,A6D,426,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=426
+r02097,E8,A6D,427,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=427
+r02098,E8,A6D,428,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=428
+r02099,E8,A6D,429,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=429
+r02100,E8,A6D,430,--action=2 --arm=6 --fcPeak=80 --rho=2 --RngRun=430
+r02101,E8,A6L,401,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=401
+r02102,E8,A6L,402,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=402
+r02103,E8,A6L,403,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=403
+r02104,E8,A6L,404,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=404
+r02105,E8,A6L,405,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=405
+r02106,E8,A6L,406,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=406
+r02107,E8,A6L,407,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=407
+r02108,E8,A6L,408,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=408
+r02109,E8,A6L,409,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=409
+r02110,E8,A6L,410,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=410
+r02111,E8,A6L,411,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=411
+r02112,E8,A6L,412,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=412
+r02113,E8,A6L,413,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=413
+r02114,E8,A6L,414,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=414
+r02115,E8,A6L,415,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=415
+r02116,E8,A6L,416,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=416
+r02117,E8,A6L,417,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=417
+r02118,E8,A6L,418,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=418
+r02119,E8,A6L,419,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=419
+r02120,E8,A6L,420,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=420
+r02121,E8,A6L,421,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=421
+r02122,E8,A6L,422,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=422
+r02123,E8,A6L,423,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=423
+r02124,E8,A6L,424,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=424
+r02125,E8,A6L,425,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=425
+r02126,E8,A6L,426,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=426
+r02127,E8,A6L,427,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=427
+r02128,E8,A6L,428,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=428
+r02129,E8,A6L,429,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=429
+r02130,E8,A6L,430,--actFrac=0.05 --action=1 --arm=6 --fcPeak=80 --rho=2 --RngRun=430
+r02131,E8,A6R,401,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=401
+r02132,E8,A6R,402,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=402
+r02133,E8,A6R,403,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=403
+r02134,E8,A6R,404,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=404
+r02135,E8,A6R,405,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=405
+r02136,E8,A6R,406,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=406
+r02137,E8,A6R,407,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=407
+r02138,E8,A6R,408,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=408
+r02139,E8,A6R,409,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=409
+r02140,E8,A6R,410,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=410
+r02141,E8,A6R,411,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=411
+r02142,E8,A6R,412,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=412
+r02143,E8,A6R,413,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=413
+r02144,E8,A6R,414,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=414
+r02145,E8,A6R,415,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=415
+r02146,E8,A6R,416,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=416
+r02147,E8,A6R,417,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=417
+r02148,E8,A6R,418,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=418
+r02149,E8,A6R,419,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=419
+r02150,E8,A6R,420,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=420
+r02151,E8,A6R,421,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=421
+r02152,E8,A6R,422,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=422
+r02153,E8,A6R,423,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=423
+r02154,E8,A6R,424,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=424
+r02155,E8,A6R,425,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=425
+r02156,E8,A6R,426,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=426
+r02157,E8,A6R,427,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=427
+r02158,E8,A6R,428,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=428
+r02159,E8,A6R,429,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=429
+r02160,E8,A6R,430,--arm=6 --confirm=1000000 --fcPeak=80 --qFrac=0.5 --rho=0 --RngRun=430
+r02161,E8,A6RL,401,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=401
+r02162,E8,A6RL,402,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=402
+r02163,E8,A6RL,403,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=403
+r02164,E8,A6RL,404,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=404
+r02165,E8,A6RL,405,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=405
+r02166,E8,A6RL,406,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=406
+r02167,E8,A6RL,407,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=407
+r02168,E8,A6RL,408,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=408
+r02169,E8,A6RL,409,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=409
+r02170,E8,A6RL,410,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=410
+r02171,E8,A6RL,411,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=411
+r02172,E8,A6RL,412,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=412
+r02173,E8,A6RL,413,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=413
+r02174,E8,A6RL,414,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=414
+r02175,E8,A6RL,415,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=415
+r02176,E8,A6RL,416,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=416
+r02177,E8,A6RL,417,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=417
+r02178,E8,A6RL,418,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=418
+r02179,E8,A6RL,419,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=419
+r02180,E8,A6RL,420,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=420
+r02181,E8,A6RL,421,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=421
+r02182,E8,A6RL,422,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=422
+r02183,E8,A6RL,423,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=423
+r02184,E8,A6RL,424,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=424
+r02185,E8,A6RL,425,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=425
+r02186,E8,A6RL,426,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=426
+r02187,E8,A6RL,427,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=427
+r02188,E8,A6RL,428,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=428
+r02189,E8,A6RL,429,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=429
+r02190,E8,A6RL,430,--actFrac=0.05 --action=1 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=430
+r02191,E8,A6RD,401,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=401
+r02192,E8,A6RD,402,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=402
+r02193,E8,A6RD,403,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=403
+r02194,E8,A6RD,404,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=404
+r02195,E8,A6RD,405,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=405
+r02196,E8,A6RD,406,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=406
+r02197,E8,A6RD,407,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=407
+r02198,E8,A6RD,408,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=408
+r02199,E8,A6RD,409,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=409
+r02200,E8,A6RD,410,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=410
+r02201,E8,A6RD,411,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=411
+r02202,E8,A6RD,412,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=412
+r02203,E8,A6RD,413,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=413
+r02204,E8,A6RD,414,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=414
+r02205,E8,A6RD,415,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=415
+r02206,E8,A6RD,416,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=416
+r02207,E8,A6RD,417,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=417
+r02208,E8,A6RD,418,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=418
+r02209,E8,A6RD,419,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=419
+r02210,E8,A6RD,420,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=420
+r02211,E8,A6RD,421,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=421
+r02212,E8,A6RD,422,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=422
+r02213,E8,A6RD,423,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=423
+r02214,E8,A6RD,424,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=424
+r02215,E8,A6RD,425,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=425
+r02216,E8,A6RD,426,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=426
+r02217,E8,A6RD,427,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=427
+r02218,E8,A6RD,428,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=428
+r02219,E8,A6RD,429,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=429
+r02220,E8,A6RD,430,--action=2 --arm=6 --confirm=1000000 --fcPeak=80 --rho=0 --RngRun=430

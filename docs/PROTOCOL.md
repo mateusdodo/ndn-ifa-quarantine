@@ -427,3 +427,15 @@ Limites previstos: o atacante confirmado é descartado, o que seria punitivo se 
 - P25 e P26: decididas por célula (confirm x pico, rho = 2) pela proporção observada em 30 sementes (confirmada se >= 95%, isto é, no máximo 1 falha). P25 exige todas as faces atacantes confirmadas até 10 + confirm + 1 s.
 - Descritivo, sem predição: número de execuções em que o usuário é confirmado como atacante.
 - Arquivos: scripts/matrix_e6.py, docs/matrix_e6.csv, scripts/run_e6.py, analysis/analyze_e6.py.
+
+## EXTENSÃO E8, pós-protocol-v1 (controle: descarte e limite apertado; declarada ANTES de qualquer execução destes braços)
+Motivação: no E3, a vantagem do desvio no ataque distribuído ocorre com limites por face de 0,25 a 1,0·C, que não ficam abaixo da taxa de cada atacante (2C/n). Descarte e limites menores não foram testados.
+Código: nenhum código novo no simulador (usa --action, --actFrac, --rlFrac e --confirm já existentes). --confirm=1000000 nunca confirma e deixa o detector liberar a marca injetada.
+Desenho: topo 1, sementes 401 a 430, 74 configurações = 2.220 execuções (docs/matrix_e8.csv).
+Predições, derivadas do mecanismo e não de dados de dev:
+- P28: |ISR(A5D) − ISR(A5)| ≤ 3 p.p. (n = 4, 8, 16, 32; picos 20 e 60): o descarte também recupera.
+- P29: ISR(A5) − ISR(A5L 0,05) ≤ 5 p.p. com n = 4 e ≥ 20 p.p. com n = 32 (o agregado admitido, n × 0,05·C, passa de C). n = 8 e 16 descritivos.
+- P30: ISR(A2 rlFrac 0,05) ≤ 60% (o limite, cerca de 9,8/s, fica abaixo da taxa do usuário). rlFrac 0,1 descritivo.
+- P31a (sanidade, vale por construção): CFP(A6D) ≤ −90 p.p. P31b: ISR(A6) − ISR(A6L 0,05) ≥ 20 p.p. (ρ = 0 e 2; picos 40, 60, 80).
+- P32 (ρ = 0): com desvio, o usuário marcado é liberado até 16 s em ≥ 95% das execuções; com descarte, em nenhuma (a face descartada não recebe Data, e a razão continua zero). Limite 0,05 descritivo. A parte do descarte decorre do mecanismo.
+Análise: analysis/analyze_e8.py, mesma regra de decisão do protocol-v1; proporções da P32 decididas pelo valor observado. Tag protocol-e8 antes da primeira semente 401.
