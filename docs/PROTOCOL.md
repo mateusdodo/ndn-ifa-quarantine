@@ -265,3 +265,157 @@ V4 NACK 0 em todas as 370 execucoes de desenvolvimento; V5 mesma semente identic
 Ressalvas: V2 e V3 vistos antes de fixar as tolerancias (checagens de sanidade). A coluna pit do faces.csv parece ser do roteador inteiro (a confirmar); nao ha contador de PIT por face, como diz a Secao 4.5.1.
 
 Confirmado (2026-12-01): a coluna pit do faces.csv e do roteador inteiro (faces 257 e 258 com pit=848 em t=15, A1 semente 1).
+
+## Extensão pré-tag: ação sobre a face suspeita (declarada em 2026-12-19, antes de implementar)
+
+Motivo: A5 contra A2 difere em dois fatores (quem dispara e qual é a reação). Para isolar a ação, a mesma decisão de suspeita passa a acionar ações diferentes.
+
+- `--action`: 0 desvia (padrão, comportamento atual); 1 limita a actFrac·C por face suspeita; 2 descarta.
+- Braços: A4L, A5L e A6L são A4, A5 e A6 com `--action=1`. O descarte (`--action=2`) entra só no A6 e no cenário central do E1.
+- Grade de actFrac: {0,25; 0,5; 1,0}, a mesma do A2.
+- A4s: `--noHint=1` (desvio sem Forwarding Hint), já previsto.
+- H6 (nova): CFP(A6) − CFP(A6L) > θ6, por actFrac e por pico. θ6 será fixado depois de observar as sementes 1 a 3 e antes de qualquer semente de confirmação.
+- Comparação secundária, pré-especificada: A5 contra A5L em E1 e E3 (ISR e vazão útil), Wilcoxon pareado com Holm na família.
+- Escopo no E1: A5L nos cenários ρ = 2 (4 picos) e ρ = 0 (3 picos); A4L só no cenário central.
+
+Nota (2026-12-19): a extensão acima implementa o T4/A5L da extensão de 2026-12-01 (ação limitar × desviar sob o mesmo detector). A4L, A6L e H6 são acréscimos; havendo conflito de escopo, vale o mais restritivo.
+
+## Calibração de kWin e tMin (declarada em 2026-12-19, antes de rodar; sementes 6 a 10)
+Detector: Random Forest sobre `ratio`, treinado em todas as execuções de treino (sementes 1 a 5), exportado por ml/export_rf.py; modelo identificado pelo md5 do conjunto de treino no cabeçalho de rf-model.hpp.
+- kWin ∈ {1, 2, 3}, com tMin = 5 s: escolhe-se o menor kWin sem nenhuma face de usuário marcada em ρ = 0 (picos 0, 40, 60 e 80 Hz, sementes 6 a 10). Se nenhum satisfizer, o de menos execuções com face de usuário marcada; empate, o menor tempo até detecção em ρ = 2 (pico 20 Hz).
+- tMin ∈ {2, 5, 10}, com o kWin escolhido: o menor valor sem oscilação (face marcada e desmarcada mais de uma vez) em nenhuma execução. Se nenhuma face de usuário for marcada em nenhuma execução, tMin não é exercitado, fica em 5 s e isso é relatado.
+Limite conhecido: o tempo até detecção é pelo menos kWin segundos, e nesse intervalo o usuário sofre o ataque sem defesa (o A2 age desde o primeiro segundo).
+
+## Resultado da calibração de kWin e tMin (dev, sementes 6 a 10; 2026-12-19)
+Pela regra declarada: kWin = 1 (0 de 20 execuções com ρ = 0 tiveram face de usuário marcada, em todos os tMin); tMin = 5 s, não exercitado (nenhuma face de usuário foi marcada, logo não houve desmarcação). Tempo até detecção igual nas 5 sementes: 1,0 s (kWin = 1), 2,0 s (kWin = 2), 3,0 s (kWin = 3). Limiar efetivo do modelo: ratio ≤ ~0,022 (cortes das 50 árvores entre 0,0217 e 0,0294; cada árvore tem um único corte).
+Limite: só ρ = 0 e ρ = 2 com atacante único e pico de 20 Hz foram exercitados.
+
+## Emenda à calibração (declarada ANTES de rodar; sementes 6 a 10)
+Motivo: a calibração acima não exercita ataque sob pico legítimo nem ataque distribuído, onde o usuário tem mais chance de ser marcado por engano (na avaliação offline, FPR de janela do usuário de 1 a 3,4% com nAtk de 4 a 32).
+Verificação: A5 com kWin ∈ {1, 2}, tMin = 5 s, qFrac = 0,5, ρ = 2, picos {40, 60, 80} Hz, nAtk ∈ {1, 8, 32}, sementes 6 a 10.
+Regra: kWin = 1 se nenhuma face de usuário for marcada em nenhuma dessas execuções; caso contrário, kWin = 2. Congelado junto com protocol-v1.
+
+## H6: resultado em dev (sementes 1 a 3) e predições, declaradas antes de qualquer semente de confirmação
+θ6 = 1 p.p. de ISR (H6: CFP(A6) − CFP(A6L) > θ6, por actFrac e pico), lida junto com a vazão útil, no mesmo sentido (Seção 4.7.2).
+Dados de dev (CFP em p.p. de ISR):
+- ρ = 0: A6 custa 0,0 em todos os picos. A6L custa 0,0 com actFrac 0,5 e 1,0, e com 0,25 em 40 Hz; com 0,25: −0,0 em 60 Hz (−20,6% de vazão) e −4,8 em 80 Hz (−41,5%).
+- ρ = 2 (referência A4), picos 40/60/80: A6 (qFrac 0,5): −7,8/−12,5/−16,4. A6L 0,25: 0,0/0,0/−6,7. A6L 0,5: 0,0/−0,9/−2,1. A6L 1,0: −11,3/−14,6/−20,2.
+Predições: P14 (ρ = 0) A6 ≥ A6L, com diferença só onde o limite fica abaixo do pico (actFrac 0,25, picos de 60 e 80 Hz; na ISR só aos 80 Hz). P15 (ρ = 2) H6 refutada com actFrac 0,25 e 0,5: um limitador bem calibrado custa menos ao usuário que o desvio com qFrac = 0,5. P16 (ρ = 2) H6 confirmada com actFrac 1,0, por 2 a 4 p.p. de ISR.
+Leitura prevista: o custo do falso positivo depende mais da calibração do limite (rlFrac, actFrac, qFrac) do que da escolha entre limitar e desviar.
+
+## A6s declarado ANTES de rodar (2026-12-19; dev, sementes 1 a 3)
+Hipótese: o desvio com atacante dividindo Q custa mais que o A6L(0,5) também porque o hint acrescenta cerca de 21 B por Interest (46,0 contra 24,6 B no E4, sem cabeçalhos de enlace): no sentido R1→Q, 50 Kbps comportam ~136 Interests/s com hint e ~250 sem, e o usuário (60 a 80 Hz) mais o atacante limitado a 0,5·C (~98/s) passam de 136/s.
+A6s: A6 com `--noHint=1`, ρ = 2, qFrac = 0,5, picos {40, 60, 80} Hz.
+Predição P17: ISR(A6s) − ISR(A6) ≥ 5 p.p. aos 60 e 80 Hz. Se ficar a menos de 5 p.p. do A6L(0,5), a diferença de bytes basta para explicar; se não recuperar ≥ 5 p.p., a hipótese é refutada e reportada.
+Se P17 valer, o hint tem custo comprovado nesta topologia e isso entra na discussão; o benefício dele está em topologias com Q a mais de um salto, que não foram testadas.
+
+## Resultado da emenda e do A6s (dev; 2026-12-20)
+Estresse (kWin ∈ {1, 2}, ρ = 2, picos 40/60/80, nAtk 1/8/32, sementes 6 a 10; 45 execuções por kWin): nenhuma face de usuário marcada; todos os atacantes detectados; tempo até detecção máximo de 1,0 s (kWin = 1) e 2,0 s (kWin = 2). Pela regra: kWin = 1, congelado. tMin = 5 s segue não exercitado.
+A6s (sementes 1 a 3, ρ = 2, qFrac 0,5): CFP −0,0/−0,9/−2,1 p.p. nos picos 40/60/80 (vazão −0,2/−1,2/−2,7%), contra −7,8/−12,5/−16,4 do A6 com hint. P17 CONFIRMADA (ganho de +7,8/+11,6/+14,3 p.p.; limiar +5 aos 60 e 80 Hz). Os valores do A6s coincidem com os do A6L (actFrac 0,5) até a casa decimal reportada.
+Leitura: com a quarentena na mesma capacidade do enlace principal e o usuário dividindo Q com o atacante, o desvio sem hint equivale a limitar, e o hint acrescenta custo de bytes nesta topologia. A vantagem do desvio, se existir, não vem do custo do falso positivo com atacante junto.
+Predição P18 (declarada antes de qualquer semente de confirmação): no E3 com nAtk ≥ 8, ISR(A5) − ISR(A5L com actFrac 0,5 ou 1,0) ≥ +20 p.p., porque cada face envia ~49 Interests/s, abaixo do limite por face (97,6/s), e o limitador não atua, enquanto o desvio age sobre toda face marcada. Se não ocorrer, a vantagem do desvio sobre limitar fica sem sustentação e será reportada assim.
+Decisão: o A6s entra no E2 (ρ = 2, qFrac 0,5, Q de 50 Kbps, picos 40/60/80).
+
+## Extensão pós-banca (declarada em 2026-12-20, ANTES de implementar); motivada pelas considerações da banca do TCC1
+Escopo da confirmação (decidido em 2026-12-20): entram E1, E2 e E3 como em "Hipóteses e limiares", mais E2B e E5 abaixo. Ficam fora da confirmação a face compartilhada (S1, S2) e os braços por prefixo (A4p, A5p, A5pL); seus resultados de dev permanecem exploratórios.
+
+1. Confundimento entre ação e população afetada (ponto da banca). A atribuição de efeito à ação (desviar ou limitar) só será feita por A5 contra A5L e por A6 contra A6L: mesmo detector, mesmas faces marcadas, mesma semente e mesma carga (pareamento por semente). O A2 (limita todas as faces) é a referência clássica, e comparações com ele não atribuem efeito ao desvio nem ao hint.
+2. E2B (colateral). Segundo usuário legítimo B (`--nUserB=1`), em face própria de R1, tráfego estável (`--userBHz`), prefixo /data/ub, que o roteador não marca de propósito; mede ISR_B e vazão_B. Grade: (a) userBHz = 10 com o pico do usuário A em {20, 40, 60} Hz; (b) userBHz = 60 com A em 20 Hz; ρ ∈ {0, 2}; braços A0, A1 (só ρ = 2), A2 (rlFrac {0,25; 0,5; 1,0}), A5, A5L (actFrac {0,25; 0,5; 1,0}), A6, A6L (actFrac {0,25; 0,5; 1,0}). O pico de A fica em até 60 Hz porque A + B de 80 Hz ou mais satura o próprio A0.
+   P19: com userBHz = 10, a ISR_B de qualquer braço com defesa fica a até 2 p.p. da do A0 (B está abaixo de qualquer limite; só o A1 degrada B).
+   P20: com userBHz = 60 e ρ = 0, G_B(A2, rlFrac 0,25) ≤ 0,85 · G_B(A0) (B excede o limite de ~48,8/s e é limitado), enquanto G_B(A6) e G_B(A6L) ficam a até 2% da G_B(A0) (só A é marcado).
+3. E5 (roteador intermediário; `--topo=2`): R1 – R2, com R2 ligado ao produtor e a Q. R1–R2 a 10 Mbps; R2–produtor e R2–Q a 50 Kbps; R2 tem rotas /data e /fake para o produtor e /quarentena para Q; R1 não tem rota para /quarentena; só Interests com hint chegam a Q. Braços A0, A1, A4 (qFrac 0,5), A4s, A5, A5L (actFrac 0,5), ρ = 2, pico de 20 Hz, 30 sementes. Validação do simulador para topo = 2: V1 a V4 da Seção 4.3.5 com as mesmas tolerâncias, nas sementes 1 a 3.
+   P21: em topo = 2, o A4s não leva nenhum Interest a Q (blackhole_q = 0) e fica a até 5 p.p. de ISR do A1; o A4 restaura a ISR a pelo menos 95% da do A0. Se P21 falhar (por exemplo, o hint não for consumido em R2), reporta-se, e isso não sustenta a necessidade do hint.
+Motivação em dev: com Q a um salto (topo = 1), A4 e A4s têm ISR idêntica e o hint só acrescenta ~21 B por Interest.
+Em todas as execuções da matriz, kWin = 1 e tMin = 5 s são passados explicitamente (o padrão compilado ainda é kWin = 2).
+
+## Resultado de dev de topo = 2 e emenda da P21 (2026-12-20; semente 1)
+Dev (ρ = 2, pico 20 Hz): A0 ISR 1,000 (atraso 0,024 s); A1 0,432 (3,33 s); A4 com hint, qFrac 0,5: ISR 1,000, atraso 0,024 s, 1455 Interests em Q e 0 no produtor (o hint atravessa R2 e é consumido em Q); A4s sem hint, qFrac 0,5: ISR 1,000, atraso 0,119 s, 0 em Q e 1455 no produtor; A5 (kWin = 1): ISR 0,982, atacante marcado em 11 s.
+P21 refutada na parte de ISR: o A4s não ficou a até 5 p.p. do A1 (1,000 contra 0,432). Causa: o limite qFrac atua sobre o tráfego desviado com ou sem hint, então o A4s com qFrac 0,5 age como limitador. A parte "o A4s não leva nenhum Interest a Q" foi confirmada (blackhole_q = 0). A afirmação sobre a ISR foi erro de especificação meu, e não de implementação.
+Emenda (antes de qualquer execução com qFrac = 0 em topo = 2): o controle de necessidade do hint é o par A4 e A4s com qFrac = 0.
+P21b: ISR(A4s, qFrac = 0) ≤ ISR(A1) + 5 p.p.; ISR(A4, qFrac = 0) ≥ 0,95 · ISR(A0).
+P21c (qFrac = 0,5): ISR(A4s) ≥ 0,95 · ISR(A0), mas o atraso do A4s é pelo menos 3 vezes o do A4 (dev: 0,119 s contra 0,024 s).
+E5 passa a ter A4 e A4s com qFrac ∈ {0; 0,5}, além dos demais braços.
+Correção de código (2026-12-20): a primeira versão do patch de usuário B lia o id da face depois de Simulator::Destroy() e derrubava as execuções com nUserB = 1; corrigido por scripts/patch_faceb_fix.py. Nenhuma execução afetada entra em resultado.
+
+## Resultado de dev de usuário B e do controle de hint em topo = 2 (2026-12-20; semente 1)
+P21b CONFIRMADA em dev: A4s (qFrac = 0, topo = 2) teve ISR 0,432, vazão 3,6/s, atraso 3,329 s e 2756 Interests no produtor, os mesmos valores do A1; A4 (qFrac = 0, topo = 2) teve ISR 1,000, atraso 0,024 s, 0 no produtor e 1808 em Q.
+P19 confirmada em dev: com userBHz = 10, B tem ISR 1,000 e vazão 10,3/s no A4 (9,8/s no A0), e 0,417 no A1.
+P20, parte do A2, confirmada em dev: com userBHz = 60 e ρ = 0, a vazão de B é 46,2/s no A2 (rlFrac 0,25) contra 62,6/s no A0 (razão 0,74; previsto ≤ 0,85). A parte A6/A6L ainda não foi medida no desenho previsto (A em 20 Hz).
+Exploratório fora do desenho (A em 40 Hz + B em 60 Hz, total acima da capacidade; semente 1): A0 ISR 0,658 (A) e 0,616 (B); A6 ISR 1,000 (A) e 1,000 (B); A6L (actFrac 0,25) 0,623 e 0,591; A2 (rlFrac 0,25) 1,000 e 1,000 com vazão de B de 47,7/s contra 59,1/s no A6. Leitura: com a rede saturada, desviar o usuário marcado a Q soma a capacidade do enlace de Q, e o CFP pode ser negativo; o A2 protege A cortando B.
+
+## Resultado de dev da P20 completa (2026-12-20; semente 1; A em 20 Hz, B em 60 Hz, ρ = 0)
+G_B: A0 62,6/s; A2 (rlFrac 0,25) 46,2/s; A6 62,6/s; A6L (actFrac 0,25) 62,6/s. P20 CONFIRMADA em dev. O A6 reduz o atraso de A (0,087 para 0,025 s) e de B (0,081 para 0,034 s) em relação ao A0, porque Q tem enlace próprio; o A6L é idêntico ao A0 porque o limite de 48,8/s não atua sobre A a 20 Hz.
+
+## ESPECIFICAÇÃO CONGELADA (protocol-v1; escrita em 2026-12-20, antes de qualquer semente de confirmação)
+Em caso de conflito, esta seção prevalece sobre as anteriores, que ficam como registro histórico.
+
+### Artefatos congelados
+- Código, modelo e matriz: o conteúdo de sim/, ml/, docs/matrix_v1.csv e scripts/matrix.py no commit da tag protocol-v1. O executor (scripts/run_matrix.py confirm) recusa rodar com árvore suja ou com mudança nesses caminhos desde a tag.
+- Matriz: docs/matrix_v1.csv, 389 configurações (E1 119, E2 90, E2B 100, E3 72, E5 8, sem as 6 duplicadas) × sementes 101 a 130 = 11.670 execuções. Cada execução roda uma única vez. Só se repete, sem olhar o resultado, a que falhar por infraestrutura (stderr.txt e _log.tsv); a que seguir faltando é excluída e contada.
+- Detector: Random Forest sobre `ratio`, 50 árvores, profundidade máxima 5, mínimo de 5 amostras por folha, random_state 42, treinado em ml/dataset_dev.csv (sementes 1 a 5), exportado por ml/export_rf.py (md5 do conjunto de treino no cabeçalho de rf-model.hpp). kWin = 1, tMin = 5 s, janela de 1 s, faces de consumo avaliadas.
+- Parâmetros: gargalo e Q de 50 Kbps (100 Kbps onde a matriz indicar), qFrac = 0,5 em A4, A5 e A6 salvo indicação, A2 e as variantes L com limites {0,25; 0,5; 1,0}·C (C nominal = 195,3 Interests/s), prazo δ = 1 s.
+- Ambiente: imagem por digest (docs/env-v2.txt); cada lote grava em sim/results/confirm/_env.txt o commit, o SHA-256 do binário e da matriz e o digest da imagem.
+
+### Medidas (por execução, sobre os Interests do usuário A enviados nos segundos 10 a 24)
+ISR com prazo, vazão útil G (Data no prazo por segundo, dividida por 15 s), atraso médio, como na Seção 4.7.2, calculadas de isr.csv. Para o usuário B, as mesmas medidas de isrB.csv. CFP e C^G_FP como nas Equações 4.2 e 4.3.
+
+### Hipóteses, limiares e célula primária
+H1: ISR(A5) − ISR(A1) ≥ 25 p.p. Primária: ρ = 2, pico 20 Hz.
+H2: ISR(A5) − ISR(A2) ≥ −5 p.p. (não inferioridade), por rlFrac. Primárias: E1 com ρ = 2, pico 20 Hz, e E3 com nAtk = 8, pico 20 Hz, para os três rlFrac (6 comparações, correção de Holm). As demais células são reportadas em tabelas completas como secundárias.
+H3: FPR por janela do Random Forest ≤ 5%. Offline: validação agrupada por execução, deixando um ρ fora e deixando um pico fora, com ml/train_eval.py e FEATS = ["ratio"], sobre ml/dataset_dev.csv, sem ajuste de hiperparâmetros. Online (secundária pré-especificada): fração de janelas de faces de usuário com pos = 1 em detector.csv das execuções A5 da confirmação.
+H4: CFP(A6) = ISR(A6) − ISR(A4 de mesma qFrac e mesma Q) ≥ −20 p.p. com ρ = 2, qFrac 0,5, Q de 50 Kbps. Confirmada só se o limite inferior do IC estiver acima de −20 nos três picos (40, 60 e 80 Hz).
+H5: C^G_FP(A6) − C^G_FP(A2) > 0 em ρ = 0, pareado com o A0, por rlFrac e pico (9 células, Holm), com A6 em qFrac 0,5 e Q de 50 Kbps. Previsão (Seção 4.7.1): só rlFrac = 0,25 confirma.
+H6: ISR(A6) − ISR(A6L) > θ6 = 1 p.p. (a referência do CFP se cancela), por ρ ∈ {0, 2}, actFrac e pico (18 células, Holm), lida junto com a vazão no mesmo sentido. Predições P14 a P16 da declaração de 2026-12-19.
+Regra de decisão (Seção 4.7.4): confirmada se o IC de 95% da diferença está inteiro do lado previsto de θ, refutada se está inteiro do lado contrário, inconclusiva se contém θ.
+
+### Predições secundárias pré-especificadas (cada uma com sua família de Holm)
+P18 (E3, nAtk ∈ {8, 16, 32}, pico 20 Hz): ISR(A5) − ISR(A5L) ≥ +20 p.p. com actFrac 0,5 e com 1,0.
+P17 (E2, ρ = 2, qFrac 0,5, Q de 50 Kbps, picos 60 e 80 Hz): ISR(A6s) − ISR(A6) ≥ +5 p.p.
+P19 e P20 (E2B), P21b e P21c (E5): como declaradas em 2026-12-20.
+As previsões do Exp. 3 de 2026-11-24 (A2 com rlFrac 0,5 perde o efeito com nAtk ≥ 4; o A4 não depende de nAtk) valem para o E3.
+A comparação A5 contra A5L (E1 e E3) é a única que atribui efeito à ação; comparações com o A2 não atribuem efeito ao desvio nem ao hint.
+
+### Estatística
+Pareamento por semente entre braços que instalam as mesmas aplicações; o A0 fica fora do pareamento em cenários com ataque. IC de 95% por bootstrap percentil das 30 diferenças pareadas (10.000 reamostragens, semente 12345). Wilcoxon de postos sinalizados bilateral, α = 0,05, com correção de Holm dentro de cada família; empate total entre braços reporta p = 1. Tamanho de efeito: Cliff's delta. Células com execuções faltando reportam o n efetivo.
+
+### Fora do escopo da confirmação
+Face compartilhada (S1 e S2) e braços por prefixo (A4p, A5p, A5pL); suas previsões (P8 a P13) e resultados de dev permanecem exploratórios.
+
+### E4 (sobrecusto)
+Sementes 201 a 205, binário final, máquina sem outra carga, depois da matriz; M1 a M3 como na Seção 4.6, com uma configuração adicional --noHint=1 para medir os bytes do hint sem a mistura de nomes.
+
+### Desvios
+Qualquer mudança depois da tag entra em "Desvio do protocolo" com data e motivo.
+
+## RESULTADOS DA CONFIRMAÇÃO (2026-12-21; protocol-v1; 11.670 execuções, 0 falhas, 0 repetidas)
+Tabelas completas: docs/resultados/ (hypotheses.md, hypotheses.csv, summary_by_config.csv); manifesto SHA-256: docs/manifest_confirm.sha256.
+H1 confirmada: +48,49 p.p. [46,67; 50,30]. H2 confirmada nas 6 células primárias: −2,18 [−2,52; −1,85] e −2,18 [−2,53; −1,86] (rlFrac 0,25 e 0,5), +4,09 (1,0) no E1; +49,53, +53,43 e +53,43 no E3 (nAtk = 8).
+H3 confirmada: offline (analysis/h3_offline.py, que reproduz as partições de ml/train_eval.py com FEATS = ["ratio"] porque ml/ está congelado) FPR de 0,60%, 0,80% e 0,60% (pior parte 0,86%, 1,03% e 0,86%), recall de 100%; online 0,06% [0,05; 0,08].
+H4 confirmada nos três picos: −7,83 [−8,28; −7,40], −12,89 [−13,29; −12,49] e −16,55 [−17,14; −15,97] p.p.
+H5: confirmada só com rlFrac 0,25 (+1,05, +20,23 e +41,20 em C^G_FP); com 0,5 e 1,0 a diferença é ≈ 0 (de −0,01 a −0,19), classificada como refutada (5) ou inconclusiva (1) pela regra. Previsão do protocolo confirmada.
+H6: 4 de 18 confirmadas (ρ = 0, actFrac 0,25, 80 Hz: +6,00 [5,14; 6,90]; ρ = 2, actFrac 1,0: +3,67, +2,21 e +2,26) e 14 refutadas; com ρ = 2 e actFrac 0,25 ou 0,5 o limitador custa menos ao usuário marcado por engano (−6,95 a −14,53 p.p. a favor do limitador). P14, P15 e P16 confirmadas.
+P17 confirmada (+12,05 e +14,53; o A6s coincide com o A6L de actFrac 0,5). P18 confirmada (+53,43 a +54,31). P20 confirmada (A2 0,25: 0,78 [0,77; 0,79]; A6 e A6L: 1,00). P21 confirmadas: A4s sem hint com qFrac 0 idêntico ao A1; A4 1,00; atraso A4s/A4 = 5,11 [5,00; 5,23]. Exp. 3 de 2026-11-24 confirmado (ISR do A2 de 39,5% a 46,9%).
+P19 parcialmente refutada (51 de 69 confirmadas, 3 inconclusivas, 15 refutadas): refutada para limites de 1,0·C (A2, A5L e A6L), para o A5L com 0,25 e 0,5 e inconclusiva para o A5 (atraso de detecção de 1 s); a previsão "qualquer braço com defesa" foi ampla demais.
+Limite: os ICs refletem a variação entre sementes de um simulador determinístico, e não a incerteza do modelo.
+
+## RESULTADO DO E4 (2026-12-21; sementes 201 a 205; binário final, sha256 5346c072...92ac; 45 execuções sequenciais, ordem rotacionada por semente)
+M1: FIB idêntica antes e depois em todas as execuções; isr.csv idêntico entre as configurações do A4 em cada semente.
+M2: Interest desviado de 46,0 B com hint e 25,0 B sem hint (mesmos nomes): o hint acrescenta 21,0 B; ramo normal de 24,6 a 24,9 B.
+M3 (mediana, mínimo a máximo, ns por chamada): base do desvio 3478 (3220–4316) e normal 491 (448–603); desvio sem hint 3370 (3002–3756). Razões contra a base: FIB 10³: desvio ×0,99 e normal ×1,04; FIB 10⁴: desvio ×1,25 (1,2475; no limite do critério) e normal ×1,28; faces suspeitas 10², 10⁴ e 10⁶: desvio ×0,96, ×1,17 e ×1,30; normal ×1,50, ×1,89 e ×3,58.
+Previsões do E4: "ramo do desvio constante em relação à FIB" confirmada só no limite (1,2475 contra o teto de 1,25; no E4 de dev de 2026-12-01 foi ×1,43); "ramo normal pode crescer com a FIB" confirmada (×1,28 em 10⁴); "ambos crescem com o número de faces suspeitas" confirmada (desvio só a partir de 10⁶). Redação permitida: "sem reindexação da FIB"; não crescimento relevante do desvio com a FIB até 10⁴ entradas, no limite do critério; nunca "O(1)" nem "constante" sem qualificação.
+Observação: o custo do desvio vem da cópia do Interest, e não do hint (desvio sem hint dentro da mesma faixa); o hint custa bytes.
+Limites: VM, só o callback da estratégia; um comando de análise rodou durante a semente 201 (às 17:28:51), sem sinal de perturbação nos valores dessa semente; cinco repetições por configuração.
+
+## ANÁLISE PÓS-HOC (2026-12-22; não pré-registrada): desvio sem hint com quarentena adjacente
+CFP contra o A4 de mesma qFrac (ρ = 2, qFrac 0,5, Q de 50 Kbps; picos 40/60/80): A6 com hint −7,83 / −12,89 / −16,55 p.p.; A6s sem hint −0,04 / −0,84 / −2,03; A6L (actFrac 0,5) −0,04 / −0,84 / −2,03; A6s − A6L = 0,00 [0,00; 0,00] nos três picos (saídas idênticas por semente). Vazão relativa ao A4: A6 −16,3 / −26,6 / −33,6%; A6s e A6L −0,2 / −1,0 / −2,7%.
+Leitura: com a quarentena adjacente, o hint é dispensável, e seus 21 B por Interest são consistentes com toda a diferença entre o desvio e o limitador no falso positivo com atacante junto. Regra de projeto: usar o hint só quando a quarentena não é adjacente (necessário a partir de dois saltos, E5). A leitura deriva de braços pré-declarados (A6s, P17), mas o contraste CFP(A6s) contra o A4 não foi uma hipótese pré-registrada.
+
+## EXTENSÃO E6, pós-protocol-v1 (declarada em 2026-12-23, ANTES de implementar e de rodar): quarentena que confirma e reabilita
+Motivação (dev): em topo = 2, onde o hint é obrigatório, o desvio com atacante junto na quarentena perde para o limitador no falso positivo. Gate (sementes de dev 1 a 3, 60 Hz, qFrac 0,5): CFP(A6) = −12,7 p.p. contra CFP(A6L) = −0,9 (A6 − A6L = −11,8). Com a quarentena adjacente e sem hint, o desvio equivale ao limitador (pós-hoc de 2026-12-22).
+Mecanismo: a quarentena é uma segunda etapa de detecção. Na réplica, o usuário legítimo recebe Data (razão de respostas normal) e o atacante não (razão ≈ 0). Uma face marcada que continua com `confirm` janelas positivas consecutivas ENQUANTO está em quarentena é confirmada como atacante e passa a ter os Interests descartados em R1 (liberando a capacidade de Q); uma face marcada cuja razão se recupera é liberada depois de tMin (5 s).
+Braços (topo = 2; qFrac 0,5; tMin 5 s; markAt 10 s; sementes 301 a 330, nunca usadas): ρ = 2, picos {40, 60, 80}: A4 (referência), A6, A6L (actFrac 0,25; 0,5; 1,0) e A6C (confirm = 1 e 2); ρ = 0, picos {40, 60, 80}: A0, A6 e A6C (confirm = 2). São 30 configurações × 30 sementes = 900 execuções. O A6C marca o atacante em t = 0 (oráculo, como no A6) e o usuário por engano em 10 s (falso positivo injetado, como no A6), mas as marcas passam pelo detector, que as confirma ou libera. Logo o E6 mede o mecanismo de confirmação e liberação, e não a detecção.
+Predições (ρ = 2, topo = 2): P22: CFP(A6C) ≥ −4 p.p. com confirm = 1 e com confirm = 2, nos três picos. P23: ISR(A6C) − ISR(A6) ≥ +5 p.p. em 60 e em 80 Hz. P24: |ISR(A6C) − ISR(A6L, actFrac 0,5)| ≤ 3 p.p. nos três picos (paridade com um limitador bem calibrado). P25: o atacante é confirmado até 10 + confirm + 1 s (detConf) em ≥ 95% das execuções. P26: o usuário é liberado até 16 s (markAt + tMin + 1; detRel) em ≥ 95% das execuções.
+Predição (ρ = 0): P27: |CFP(A6C)| ≤ 1 p.p. (contra o A0) nos três picos.
+Mudanças de código: QuarantineStrategy ganha o conjunto s_dropFaces (Interests da face descartados em R1); o Detector ganha confirm, Inject() e a liberação reportada; o cenário ganha --confirm=K. O detector.csv do A5 mantém o formato do protocol-v1 (a coluna conf só existe com confirm > 0).
+Condições antes de rodar: (1) REGRESSAO OK nos 9 casos de dev; (2) analysis/repro_check.py com 40 execuções da confirmação e o binário novo, com 0 divergências (inclui o detector.csv do A5); (3) tag protocol-e6 criada antes da primeira execução com sementes novas.
+Limites previstos: o atacante confirmado é descartado, o que seria punitivo se a confirmação errasse (uma quarentena indisponível produziria falsa confirmação); um atacante que mistura nomes válidos seria respondido pela réplica e não seria confirmado; as marcas do atacante e do falso positivo são injetadas (oráculo), e não detectadas.

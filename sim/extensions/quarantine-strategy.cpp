@@ -22,6 +22,13 @@ uint64_t QuarantineStrategy::s_nsNormal = 0;
 uint64_t QuarantineStrategy::s_nNormal = 0;
 uint64_t QuarantineStrategy::s_bytesHint = 0;
 uint64_t QuarantineStrategy::s_bytesNormal = 0;
+int QuarantineStrategy::s_action = 0;
+double QuarantineStrategy::s_actLimit = 0;
+bool QuarantineStrategy::s_noHint = false;
+std::map<FaceId, QuarantineStrategy::RateWin> QuarantineStrategy::s_actWin;
+uint64_t QuarantineStrategy::s_actDrops = 0;
+std::set<FaceId> QuarantineStrategy::s_dropFaces;
+uint64_t QuarantineStrategy::s_confDrops = 0;
 
 QuarantineStrategy::QuarantineStrategy(Forwarder& forwarder, const Name& name)
   : Strategy(forwarder)
@@ -59,6 +66,12 @@ QuarantineStrategy::afterReceiveInterest(const FaceEndpoint& ingress, const Inte
     }
   }
 
+  if (!s_dropFaces.empty() && s_dropFaces.count(ingress.face.getId()) > 0) {   // E6: face confirmada como atacante
+    ++s_confDrops;
+    this->rejectPendingInterest(pitEntry);
+    return;
+  }
+
   if (hasPendingOutRecords(*pitEntry)) {
     return;
   }
@@ -70,6 +83,24 @@ QuarantineStrategy::afterReceiveInterest(const FaceEndpoint& ingress, const Inte
     for (const auto& p : s_suspectPrefixes) {
       if (p.isPrefixOf(interest.getName())) { suspect = true; break; }
     }
+  }
+  if (suspect && s_action != 0) {   // A4L/A5L/A6L (limita) e variante de descarte
+    if (s_action == 2) {
+      ++s_actDrops;
+      this->rejectPendingInterest(pitEntry);
+      return;
+    }
+    if (s_actLimit > 0) {
+      double now = ns3::Simulator::Now().GetSeconds();
+      RateWin& w = s_actWin[ingress.face.getId()];
+      if (now - w.start >= 1.0) { w.start = now; w.n = 0; }
+      if (++w.n > s_actLimit) {
+        ++s_actDrops;
+        this->rejectPendingInterest(pitEntry);
+        return;
+      }
+    }
+    suspect = false;   // dentro do limite: segue o ramo normal (FIB), sem desvio
   }
   if (s_quarantineFace != nullptr && suspect) {
     if (s_qLimit > 0) {   // Exp. 2: limite por face sobre o trafego desviado
@@ -85,7 +116,7 @@ QuarantineStrategy::afterReceiveInterest(const FaceEndpoint& ingress, const Inte
     auto copy = std::make_shared<Interest>(interest);
     ::ndn::DelegationList hint;
     hint.insert(1, Name("/quarentena"));
-    copy->setForwardingHint(hint);
+    if (!s_noHint) copy->setForwardingHint(hint);   // A4s: envio direto pela face de Q
     {
       auto t1 = std::chrono::steady_clock::now();
       s_nsHint += std::chrono::duration_cast<std::chrono::nanoseconds>(t1 - t0).count();
