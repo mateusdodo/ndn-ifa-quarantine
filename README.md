@@ -1,17 +1,34 @@
 # ndn-symlink-ifa-defense
 
-Avaliação, por simulação (ndnSIM 2.8), de uma reação a *Interest Flooding Attacks* (IFA) em NDN que desvia o tráfego de faces suspeitas para um nó de quarentena por *Forwarding Hint*, decidida por um detector *Random Forest*. Trabalho de TCC (UFC Quixadá). **Em andamento: ainda não há resultados finais.**
+Avaliação, por simulação (ndnSIM 2.8), de uma reação a *Interest Flooding Attacks* (IFA) em NDN que desvia os Interests de faces suspeitas para um nó de quarentena com réplica, por *Forwarding Hint*, a partir da decisão de um detector *Random Forest*. Trabalho de TCC (UFC Quixadá).
+
+O nome do repositório vem do piloto. A proposta atual não usa links simbólicos.
 
 ## Status
-- `legacy/pilot-v0/` e a tag `pilot-v0`: experimento piloto. **Não é reprodutível e não deve ser citado como evidência** (rótulo vindo do nome do arquivo, poucas simulações normais distintas, sem repetição estatística, "desvio" fixo no código do usuário). Mantido por transparência.
-- Branch `v2-rebuild`: reavaliação com protocolo pré-definido (`docs/PROTOCOL.md`), sementes separadas (desenvolvimento 1-10, confirmação 101-130, E4 201-205), ISR com prazo e validação do detector agrupada por execução e por cenário.
-- Os números em `docs/PROTOCOL.md` vêm de sementes de desenvolvimento e são provisórios.
+Coleta encerrada em 27/12/2026. Resultados em `docs/resultados/`, predições e decisões em `docs/PROTOCOL.md`.
 
-## Escopo
-Braços: A0 (sem ataque), A1 (sem defesa), A2 (limite por face), A4 (detector ideal), A5 (Random Forest), A6 (falso positivo). Não há alegação de complexidade O(1) nem de "imunidade a falsos positivos": o custo do falso positivo é medido e depende da capacidade e do limite por face da quarentena.
+| Bloco | Tag | Sementes |
+|---|---|---|
+| Confirmação (E1 a E3, E5) | `protocol-v1` | 101 a 130 |
+| Sobrecusto (E4) | `protocol-v1` | 201 a 205 |
+| Extensão: confirmação e liberação na quarentena (E6) | `protocol-e6` | 301 a 330 |
+| Controle: descarte e limite apertado (E8) | `protocol-e8` | 401 a 430 |
+
+## Resumo dos achados
+- O detector com desvio recupera a disponibilidade sob ataque e funciona no ataque distribuído, onde os limites de taxa de 0,25 a 1,0·C não atuam. O descarte com o mesmo detector recupera igualmente.
+- Com um falso positivo e o atacante na mesma quarentena, o desvio com *hint* custa mais que um limitador bem calibrado. A hipótese de que custaria menos foi refutada em geral.
+- O *hint* é necessário quando a quarentena está a dois saltos.
+- Na quarentena, confirmar o atacante e liberar o usuário reduz esse custo (E6, com marcas injetadas).
+- Com desvio o usuário marcado por engano é liberado; com descarte, não.
+
+## Limitações
+Topologias pequenas, produtor sintético, atacante que nunca recebe resposta, comparação apenas com implementações próprias de limite e descarte.
+
+## Piloto
+`legacy/pilot-v0/` e a tag `pilot-v0` **não são reprodutíveis e não devem ser citados como evidência**. Mantidos por transparência.
 
 ## Ambiente
-Imagem `emrevoid/ndnsim:2.8` (terceiros) fixada por digest em `docs/env-v2.txt`. Gere o registro com `bash scripts/env_snapshot.sh`.
+Imagem `emrevoid/ndnsim:2.8` (terceiros), fixada por digest em `docs/env-v2.txt`.
 
 ## Créditos
 O sistema de build (`sim/waf`, `sim/wscript`, `sim/.waf-tools`) vem do minicurso SBRC 2021 (`insert-lab/mc-ndn-sbrc2021`); veja a licença original.

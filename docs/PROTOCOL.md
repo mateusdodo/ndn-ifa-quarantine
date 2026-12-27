@@ -439,3 +439,26 @@ Predições, derivadas do mecanismo e não de dados de dev:
 - P31a (sanidade, vale por construção): CFP(A6D) ≤ −90 p.p. P31b: ISR(A6) − ISR(A6L 0,05) ≥ 20 p.p. (ρ = 0 e 2; picos 40, 60, 80).
 - P32 (ρ = 0): com desvio, o usuário marcado é liberado até 16 s em ≥ 95% das execuções; com descarte, em nenhuma (a face descartada não recebe Data, e a razão continua zero). Limite 0,05 descritivo. A parte do descarte decorre do mecanismo.
 Análise: analysis/analyze_e8.py, mesma regra de decisão do protocol-v1; proporções da P32 decididas pelo valor observado. Tag protocol-e8 antes da primeira semente 401.
+
+## RESULTADOS do E6 e do E8 (2026-12-27; extensões pós-protocol-v1)
+Coleta: E6 com 900 execuções (sementes 301 a 330, tag protocol-e6) e E8 com 2.220 (sementes 401 a 430, tag protocol-e8), 0 falhas. Tabelas em docs/resultados/e6 e e8; manifestos em docs/manifest_e6.sha256 e manifest_e8.sha256. Valores em p.p. de ISR.
+
+E6 (topo 2; marcas injetadas): todas as predições confirmadas.
+- P22 (6/6): CFP(A6C) entre −1,02 e 0,00.
+- P23 (4/4): A6C − A6 entre +12,98 e +16,97.
+- P24 (6/6): A6C − A6L(0,5) entre −0,06 e +2,22.
+- P25 e P26 (6/6 cada): 30/30 em todas as células. P27 (3/3): |CFP| = 0,00.
+- Descritivo: o usuário não foi confirmado como atacante em nenhuma execução.
+
+E8 (topo 1): todas as predições com critério confirmadas.
+- P28 (8/8): A5D − A5 = 0,00. No ataque distribuído simulado, o descarte recupera tanto quanto o desvio.
+- P29 (4/4): A5 − A5L(0,05) de 0,48 a 0,50 com 4 atacantes e de 36,32 a 43,62 com 32. Descritivo: 0,82 a 1,42 com 8; 1,88 a 11,15 com 16.
+- P30 (8/8): ISR do A2 com rlFrac 0,05 entre 7,00 e 51,20.
+- P31a (6/6): CFP(A6D) entre −99,94 e −99,62. P31b (6/6): A6 − A6L(0,05) entre 65,17 e 82,64.
+- P32 (6/6): usuário liberado em 30/30 com desvio e em 0/30 com descarte, nos três picos. Descritivo: limite 0,05 também libera (30/30).
+- Descritivo: CFP(A6) = −0,01 a −0,02 (rho = 0) e −7,63 / −12,92 / −16,57 (rho = 2), próximo da confirmação (−7,83 / −12,89 / −16,55).
+
+Leitura:
+1. A vantagem no ataque distribuído é sobre a limitação de taxa nas taxas testadas, não sobre o descarte. Não afirmar que só o desvio resolve esse cenário.
+2. O que distingue o desvio do descarte, neste estudo, é o custo do falso positivo e a reversibilidade. O custo é condicionado a um erro injetado; a parte do descarte na P32 decorre do mecanismo.
+3. O A6C descarta o atacante depois de confirmá-lo. Não foram testados: quarentena indisponível, atacante com nomes válidos e detecção real em vez de marca injetada.
