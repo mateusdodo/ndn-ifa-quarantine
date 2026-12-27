@@ -419,3 +419,11 @@ Predição (ρ = 0): P27: |CFP(A6C)| ≤ 1 p.p. (contra o A0) nos três picos.
 Mudanças de código: QuarantineStrategy ganha o conjunto s_dropFaces (Interests da face descartados em R1); o Detector ganha confirm, Inject() e a liberação reportada; o cenário ganha --confirm=K. O detector.csv do A5 mantém o formato do protocol-v1 (a coluna conf só existe com confirm > 0).
 Condições antes de rodar: (1) REGRESSAO OK nos 9 casos de dev; (2) analysis/repro_check.py com 40 execuções da confirmação e o binário novo, com 0 divergências (inclui o detector.csv do A5); (3) tag protocol-e6 criada antes da primeira execução com sementes novas.
 Limites previstos: o atacante confirmado é descartado, o que seria punitivo se a confirmação errasse (uma quarentena indisponível produziria falsa confirmação); um atacante que mistura nomes válidos seria respondido pela réplica e não seria confirmado; as marcas do atacante e do falso positivo são injetadas (oráculo), e não detectadas.
+
+### E6: operacionalização da análise (antes da tag protocol-e6 e de qualquer semente 301 a 330)
+- Data: a declaração acima traz 2026-12-23, mas foi registrada em 2026-12-27 (commit 0bad84e), no mesmo dia da implementação e antes dela. Vale a data do commit.
+- P23 vale para confirm = 1 e para confirm = 2 (4 comparações). P22 e P24 têm 6 comparações; P27, 3.
+- ISR, diferenças pareadas por semente, IC e regra de decisão: os mesmos do protocol-v1 (analysis/analyze.py). CFP(A6C) é contra o A4 com rho = 2 e contra o A0 com rho = 0.
+- P25 e P26: decididas por célula (confirm x pico, rho = 2) pela proporção observada em 30 sementes (confirmada se >= 95%, isto é, no máximo 1 falha). P25 exige todas as faces atacantes confirmadas até 10 + confirm + 1 s.
+- Descritivo, sem predição: número de execuções em que o usuário é confirmado como atacante.
+- Arquivos: scripts/matrix_e6.py, docs/matrix_e6.csv, scripts/run_e6.py, analysis/analyze_e6.py.
