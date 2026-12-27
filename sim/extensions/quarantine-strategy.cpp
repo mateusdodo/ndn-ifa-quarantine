@@ -27,6 +27,8 @@ double QuarantineStrategy::s_actLimit = 0;
 bool QuarantineStrategy::s_noHint = false;
 std::map<FaceId, QuarantineStrategy::RateWin> QuarantineStrategy::s_actWin;
 uint64_t QuarantineStrategy::s_actDrops = 0;
+std::set<FaceId> QuarantineStrategy::s_dropFaces;
+uint64_t QuarantineStrategy::s_confDrops = 0;
 
 QuarantineStrategy::QuarantineStrategy(Forwarder& forwarder, const Name& name)
   : Strategy(forwarder)
@@ -62,6 +64,12 @@ QuarantineStrategy::afterReceiveInterest(const FaceEndpoint& ingress, const Inte
       this->rejectPendingInterest(pitEntry);  // descarta antes de ocupar a PIT
       return;
     }
+  }
+
+  if (!s_dropFaces.empty() && s_dropFaces.count(ingress.face.getId()) > 0) {   // E6: face confirmada como atacante
+    ++s_confDrops;
+    this->rejectPendingInterest(pitEntry);
+    return;
   }
 
   if (hasPendingOutRecords(*pitEntry)) {

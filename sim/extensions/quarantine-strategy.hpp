@@ -40,6 +40,8 @@ public:
   static bool s_noHint;       // A4s: desvia sem Forwarding Hint
   static std::map<FaceId, RateWin> s_actWin;
   static uint64_t s_actDrops;
+  static std::set<FaceId> s_dropFaces;   // E6: faces confirmadas como atacantes (Interests descartados em R1)
+  static uint64_t s_confDrops;
   static std::map<FaceId, RateWin> s_win;
   static uint64_t s_hintSent, s_normalSent, s_rlDrops, s_qDrops;
   static uint64_t s_nsHint, s_nHint, s_nsNormal, s_nNormal, s_bytesHint, s_bytesNormal;

@@ -70,6 +70,10 @@ static void MarkSuspect(nfd::FaceId id) {
   nfd::fw::QuarantineStrategy::s_suspects.insert(id);
 }
 
+static void InjectFlag(ifa::Detector* d, nfd::FaceId f, double t) {
+  d->Inject(f, t);
+}
+
 static void OnUserTx(std::shared_ptr<const ndn::Interest> i, Ptr<ndn::App>, std::shared_ptr<ndn::Face>) {
   std::string n = i->getName().toUri();
   if (g_sentTime.count(n)) return;
@@ -143,7 +147,7 @@ int run(int argc, char* argv[]) {
   uint32_t action = 0, noHint = 0;
   double actFrac = 0.5;
   uint32_t kWin = 2;   // A5: janelas positivas consecutivas (a calibrar nas sementes 6-10)
-  double tMin = 5.0; uint32_t topo = 1, nUserB = 0; double userBHz = 10.0;   // A5: tempo minimo marcada antes de reavaliar, em s (a calibrar nas sementes 6-10)
+  double tMin = 5.0; uint32_t topo = 1, nUserB = 0, confirm = 0; double userBHz = 10.0;   // A5: tempo minimo marcada antes de reavaliar, em s (a calibrar nas sementes 6-10)
   uint32_t interestBytes = 32, payload = 32;
   uint32_t fibN = 0, suspN = 0, nAtk = 1, shared = 0, byPrefix = 0;
   std::string bw = "50Kbps", qbw = "50Kbps", outDir = ".", commit = "unknown";
@@ -181,6 +185,7 @@ int run(int argc, char* argv[]) {
   cmd.AddValue("topo", "1 = R1 liga produtor e Q (padrao); 2 = R1-R2, com R2 ligado ao produtor e a Q", topo);
   cmd.AddValue("nUserB", "0 ou 1: segundo usuario legitimo (B), face propria em R1, nunca marcado de proposito", nUserB);
   cmd.AddValue("userBHz", "taxa do usuario B (Poisson)", userBHz);
+  cmd.AddValue("confirm", "A6C (arm=6): janelas positivas em quarentena para confirmar o atacante e descarta-lo (0 = sem E6)", confirm);
   cmd.Parse(argc, argv);
   if (action > 2) { std::cerr << "action invalida (0, 1 ou 2)\n"; return 2; }
   if (topo != 1 && topo != 2) { std::cerr << "topo invalida (1 ou 2)\n"; return 2; }
@@ -268,20 +273,25 @@ int run(int argc, char* argv[]) {
   if (arm == 4 && byPrefix) QuarantineStrategy::s_suspectPrefixes.push_back(ndn::Name("/fake"));
   if (arm == 4 && !byPrefix) QuarantineStrategy::s_suspects.insert(attFaceId);
   if (arm == 4 && !byPrefix) for (auto& f : faceExt) QuarantineStrategy::s_suspects.insert(f->getId());
-  if (arm == 6) {   // A6: face do usuario marcada por engano; atacante (se houver) tambem desviado
+  if (arm == 6 && confirm == 0) {   // A6: face do usuario marcada por engano; atacante (se houver) tambem desviado
     if (rho > 0) QuarantineStrategy::s_suspects.insert(attFaceId);
     if (rho > 0) for (auto& f : faceExt) QuarantineStrategy::s_suspects.insert(f->getId());
     Simulator::Schedule(Seconds(markAt), &MarkSuspect, faceUser->getId());
   }
   if (arm == 2) QuarantineStrategy::s_rlLimit = rlFrac * capacityHz;
   std::unique_ptr<ifa::Detector> det;
-  if (arm == 5) {
-    det.reset(new ifa::Detector(kWin, tMin, outDir + "/detector.csv"));
+  if (arm == 5 || (arm == 6 && confirm > 0)) {
+    det.reset(new ifa::Detector(arm == 5 ? kWin : 1000000u, tMin, outDir + "/detector.csv"));
+    det->SetConfirm(arm == 6 ? confirm : 0);
     det->AddFace(faceUser->getId());
     det->AddFace(faceAtt->getId());
     for (auto& f : faceExt) det->AddFace(f->getId());
     if (nUserB > 0) det->AddFace(l3->getFaceByNetDevice(dB.Get(1))->getId());
     g_det = det.get();
+    if (arm == 6) {   // A6C: as faces marcadas entram como no A6 (atacante em t = 0, usuario em markAt), mas pelo detector
+      if (rho > 0) { det->Inject(attFaceId, 0.0); for (auto& f : faceExt) det->Inject(f->getId(), 0.0); }
+      Simulator::Schedule(Seconds(markAt), &InjectFlag, det.get(), faceUser->getId(), markAt);
+    }
   }
   QuarantineStrategy::s_qLimit = qFrac * capacityHz;
   QuarantineStrategy::s_action = (int)action;
@@ -395,10 +405,11 @@ int run(int argc, char* argv[]) {
        << "\nnormalSent=" << QuarantineStrategy::s_normalSent
        << "\nblackhole_prod=" << ndn::BlackholeProducer::s_received[prod->GetId()]
        << "\nblackhole_q=" << ndn::BlackholeProducer::s_received[q->GetId()]
-       << "\nnAtk=" << nAtk << "\nshared=" << shared << "\nbyPrefix=" << byPrefix << "\nattFaces=" << attFacesStr << "\nfibN=" << fibN << "\nsuspN=" << suspN<< "\nfibBefore=" << fibBefore << "\nfibAfter=" << fibAfter<< "\nnsHint=" << QuarantineStrategy::s_nsHint << "\nnHint=" << QuarantineStrategy::s_nHint<< "\nnsNormal=" << QuarantineStrategy::s_nsNormal << "\nnNormal=" << QuarantineStrategy::s_nNormal<< "\nbytesHint=" << QuarantineStrategy::s_bytesHint << "\nbytesNormal=" << QuarantineStrategy::s_bytesNormal<< "\ntopo=" << topo << "\nnUserB=" << nUserB << "\nuserBHz=" << userBHz
+       << "\nnAtk=" << nAtk << "\nshared=" << shared << "\nbyPrefix=" << byPrefix << "\nattFaces=" << attFacesStr << "\nfibN=" << fibN << "\nsuspN=" << suspN<< "\nfibBefore=" << fibBefore << "\nfibAfter=" << fibAfter<< "\nnsHint=" << QuarantineStrategy::s_nsHint << "\nnHint=" << QuarantineStrategy::s_nHint<< "\nnsNormal=" << QuarantineStrategy::s_nsNormal << "\nnNormal=" << QuarantineStrategy::s_nNormal<< "\nbytesHint=" << QuarantineStrategy::s_bytesHint << "\nbytesNormal=" << QuarantineStrategy::s_bytesNormal<< "\nconfirm=" << confirm << "\ntopo=" << topo << "\nnUserB=" << nUserB << "\nuserBHz=" << userBHz
        << "\nfaceB=" << faceBId
        << "\nkWin=" << kWin << "\ntMin=" << tMin << "\ndetFirst=" << (det ? det->Summary() : std::string("none"))
-       << "\naction=" << action << "\nactFrac=" << actFrac << "\nactDrops=" << QuarantineStrategy::s_actDrops << "\nnoHint=" << noHint
+       << "\ndetConf=" << (det ? det->ConfSummary() : std::string("none")) << "\ndetRel=" << (det ? det->RelSummary() : std::string("none"))
+       << "\naction=" << action << "\nactFrac=" << actFrac << "\nactDrops=" << QuarantineStrategy::s_actDrops << "\nconfDrops=" << QuarantineStrategy::s_confDrops << "\nnoHint=" << noHint
        << "\nqFrac=" << qFrac << "\nqDrops=" << QuarantineStrategy::s_qDrops << "\nfcPeak=" << fcPeak << "\nmarkAt=" << markAt << "\nbw=" << bw << "\nqbw=" << qbw << "\nuserHz=" << userHz
        << "\nduration=" << duration << "\natkStart=" << atkStart << "\natkStop=" << atkStop
        << "\ndeadline=" << g_deadline << "\ncommit=" << commit << "\n";
