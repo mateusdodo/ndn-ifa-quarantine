@@ -1,0 +1,38 @@
+family,hyp,cell,n,estimativa,ic_lo,ic_hi,theta,direcao,p_wilcoxon,cliff_delta,decisao,nota,p_holm
+P22,CFP(A6C) >= -4 p.p.,"rho=2, pico 40, confirm=1",30,-0.0005,-0.0007,-0.0002,-4,ge,0.0015,-0.0222,confirmada,,0.0015
+P22,CFP(A6C) >= -4 p.p.,"rho=2, pico 40, confirm=2",30,-0.0778,-0.1182,-0.0394,-4,ge,0.0002,-0.2911,confirmada,,0.0004
+P22,CFP(A6C) >= -4 p.p.,"rho=2, pico 60, confirm=1",30,-0.0005,-0.0007,-0.0003,-4,ge,0.0001,-0.0356,confirmada,,0.0004
+P22,CFP(A6C) >= -4 p.p.,"rho=2, pico 60, confirm=2",30,-0.5299,-0.6394,-0.4209,-4,ge,0.0000,-0.8878,confirmada,,0.0000
+P22,CFP(A6C) >= -4 p.p.,"rho=2, pico 80, confirm=1",30,-0.0539,-0.1350,-0.0009,-4,ge,0.0000,-0.1056,confirmada,,0.0000
+P22,CFP(A6C) >= -4 p.p.,"rho=2, pico 80, confirm=2",30,-1.0151,-1.2197,-0.8391,-4,ge,0.0000,-0.9044,confirmada,,0.0000
+P23,ISR(A6C) - ISR(A6) >= 5 p.p.,"rho=2, pico 60, confirm=1",30,13.5062,12.9974,13.9661,5,ge,0.0000,1.0000,confirmada,,0.0000
+P23,ISR(A6C) - ISR(A6) >= 5 p.p.,"rho=2, pico 60, confirm=2",30,12.9768,12.4822,13.4417,5,ge,0.0000,1.0000,confirmada,,0.0000
+P23,ISR(A6C) - ISR(A6) >= 5 p.p.,"rho=2, pico 80, confirm=1",30,16.9736,16.4379,17.5040,5,ge,0.0000,1.0000,confirmada,,0.0000
+P23,ISR(A6C) - ISR(A6) >= 5 p.p.,"rho=2, pico 80, confirm=2",30,16.0124,15.5180,16.5070,5,ge,0.0000,1.0000,confirmada,,0.0000
+P24,"|ISR(A6C) - ISR(A6L 0,5)| <= 3 p.p.","rho=2, pico 40, confirm=1",30,0.0219,0.0052,0.0441,"(-3, 3)",in,0.9250,0.0689,confirmada,,0.9250
+P24,"|ISR(A6C) - ISR(A6L 0,5)| <= 3 p.p.","rho=2, pico 40, confirm=2",30,-0.0554,-0.1018,-0.0106,"(-3, 3)",in,0.0152,-0.2000,confirmada,,0.0305
+P24,"|ISR(A6C) - ISR(A6L 0,5)| <= 3 p.p.","rho=2, pico 60, confirm=1",30,0.9664,0.8149,1.1304,"(-3, 3)",in,0.0000,0.9667,confirmada,,0.0000
+P24,"|ISR(A6C) - ISR(A6L 0,5)| <= 3 p.p.","rho=2, pico 60, confirm=2",30,0.4370,0.2796,0.6017,"(-3, 3)",in,0.0000,0.5578,confirmada,,0.0001
+P24,"|ISR(A6C) - ISR(A6L 0,5)| <= 3 p.p.","rho=2, pico 80, confirm=1",30,2.2244,2.0425,2.3992,"(-3, 3)",in,0.0000,1.0000,confirmada,,0.0000
+P24,"|ISR(A6C) - ISR(A6L 0,5)| <= 3 p.p.","rho=2, pico 80, confirm=2",30,1.2632,0.9941,1.5003,"(-3, 3)",in,0.0000,0.8222,confirmada,,0.0000
+P25,atacante confirmado ate 11 + confirm s em >= 95%,"rho=2, pico 40, confirm=1",30,100.0000,100.0000,100.0000,95,ge,,,confirmada,30/30,
+P25,atacante confirmado ate 11 + confirm s em >= 95%,"rho=2, pico 40, confirm=2",30,100.0000,100.0000,100.0000,95,ge,,,confirmada,30/30,
+P25,atacante confirmado ate 11 + confirm s em >= 95%,"rho=2, pico 60, confirm=1",30,100.0000,100.0000,100.0000,95,ge,,,confirmada,30/30,
+P25,atacante confirmado ate 11 + confirm s em >= 95%,"rho=2, pico 60, confirm=2",30,100.0000,100.0000,100.0000,95,ge,,,confirmada,30/30,
+P25,atacante confirmado ate 11 + confirm s em >= 95%,"rho=2, pico 80, confirm=1",30,100.0000,100.0000,100.0000,95,ge,,,confirmada,30/30,
+P25,atacante confirmado ate 11 + confirm s em >= 95%,"rho=2, pico 80, confirm=2",30,100.0000,100.0000,100.0000,95,ge,,,confirmada,30/30,
+P26,usuario liberado ate 16 s em >= 95%,"rho=2, pico 40, confirm=1",30,100.0000,100.0000,100.0000,95,ge,,,confirmada,30/30,
+P26,usuario liberado ate 16 s em >= 95%,"rho=2, pico 40, confirm=2",30,100.0000,100.0000,100.0000,95,ge,,,confirmada,30/30,
+P26,usuario liberado ate 16 s em >= 95%,"rho=2, pico 60, confirm=1",30,100.0000,100.0000,100.0000,95,ge,,,confirmada,30/30,
+P26,usuario liberado ate 16 s em >= 95%,"rho=2, pico 60, confirm=2",30,100.0000,100.0000,100.0000,95,ge,,,confirmada,30/30,
+P26,usuario liberado ate 16 s em >= 95%,"rho=2, pico 80, confirm=1",30,100.0000,100.0000,100.0000,95,ge,,,confirmada,30/30,
+P26,usuario liberado ate 16 s em >= 95%,"rho=2, pico 80, confirm=2",30,100.0000,100.0000,100.0000,95,ge,,,confirmada,30/30,
+P27,|CFP(A6C)| <= 1 p.p. (contra A0),"rho=0, pico 40, confirm=2",30,0.0000,0.0000,0.0000,"(-1, 1)",in,1.0000,0.0000,confirmada,,1.0000
+P27,|CFP(A6C)| <= 1 p.p. (contra A0),"rho=0, pico 60, confirm=2",30,0.0000,0.0000,0.0000,"(-1, 1)",in,1.0000,0.0000,confirmada,,1.0000
+P27,|CFP(A6C)| <= 1 p.p. (contra A0),"rho=0, pico 80, confirm=2",30,-0.0001,-0.0003,-0.0000,"(-1, 1)",in,0.0431,-0.0056,confirmada,,0.1293
+seguranca,usuario confirmado como atacante (descritivo),"rho=2, pico 40, confirm=1",30,0.0000,0.0000,0.0000,,-,,,descritiva,,
+seguranca,usuario confirmado como atacante (descritivo),"rho=2, pico 40, confirm=2",30,0.0000,0.0000,0.0000,,-,,,descritiva,,
+seguranca,usuario confirmado como atacante (descritivo),"rho=2, pico 60, confirm=1",30,0.0000,0.0000,0.0000,,-,,,descritiva,,
+seguranca,usuario confirmado como atacante (descritivo),"rho=2, pico 60, confirm=2",30,0.0000,0.0000,0.0000,,-,,,descritiva,,
+seguranca,usuario confirmado como atacante (descritivo),"rho=2, pico 80, confirm=1",30,0.0000,0.0000,0.0000,,-,,,descritiva,,
+seguranca,usuario confirmado como atacante (descritivo),"rho=2, pico 80, confirm=2",30,0.0000,0.0000,0.0000,,-,,,descritiva,,
