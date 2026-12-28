@@ -419,3 +419,52 @@ Predição (ρ = 0): P27: |CFP(A6C)| ≤ 1 p.p. (contra o A0) nos três picos.
 Mudanças de código: QuarantineStrategy ganha o conjunto s_dropFaces (Interests da face descartados em R1); o Detector ganha confirm, Inject() e a liberação reportada; o cenário ganha --confirm=K. O detector.csv do A5 mantém o formato do protocol-v1 (a coluna conf só existe com confirm > 0).
 Condições antes de rodar: (1) REGRESSAO OK nos 9 casos de dev; (2) analysis/repro_check.py com 40 execuções da confirmação e o binário novo, com 0 divergências (inclui o detector.csv do A5); (3) tag protocol-e6 criada antes da primeira execução com sementes novas.
 Limites previstos: o atacante confirmado é descartado, o que seria punitivo se a confirmação errasse (uma quarentena indisponível produziria falsa confirmação); um atacante que mistura nomes válidos seria respondido pela réplica e não seria confirmado; as marcas do atacante e do falso positivo são injetadas (oráculo), e não detectadas.
+
+### E6: operacionalização da análise (antes da tag protocol-e6 e de qualquer semente 301 a 330)
+- Data: a declaração acima traz 2026-12-23, mas foi registrada em 2026-12-27 (commit 0bad84e), no mesmo dia da implementação e antes dela. Vale a data do commit.
+- P23 vale para confirm = 1 e para confirm = 2 (4 comparações). P22 e P24 têm 6 comparações; P27, 3.
+- ISR, diferenças pareadas por semente, IC e regra de decisão: os mesmos do protocol-v1 (analysis/analyze.py). CFP(A6C) é contra o A4 com rho = 2 e contra o A0 com rho = 0.
+- P25 e P26: decididas por célula (confirm x pico, rho = 2) pela proporção observada em 30 sementes (confirmada se >= 95%, isto é, no máximo 1 falha). P25 exige todas as faces atacantes confirmadas até 10 + confirm + 1 s.
+- Descritivo, sem predição: número de execuções em que o usuário é confirmado como atacante.
+- Arquivos: scripts/matrix_e6.py, docs/matrix_e6.csv, scripts/run_e6.py, analysis/analyze_e6.py.
+
+## EXTENSÃO E8, pós-protocol-v1 (controle: descarte e limite apertado; declarada ANTES de qualquer execução destes braços)
+Motivação: no E3, a vantagem do desvio no ataque distribuído ocorre com limites por face de 0,25 a 1,0·C, que não ficam abaixo da taxa de cada atacante (2C/n). Descarte e limites menores não foram testados.
+Código: nenhum código novo no simulador (usa --action, --actFrac, --rlFrac e --confirm já existentes). --confirm=1000000 nunca confirma e deixa o detector liberar a marca injetada.
+Desenho: topo 1, sementes 401 a 430, 74 configurações = 2.220 execuções (docs/matrix_e8.csv).
+Predições, derivadas do mecanismo e não de dados de dev:
+- P28: |ISR(A5D) − ISR(A5)| ≤ 3 p.p. (n = 4, 8, 16, 32; picos 20 e 60): o descarte também recupera.
+- P29: ISR(A5) − ISR(A5L 0,05) ≤ 5 p.p. com n = 4 e ≥ 20 p.p. com n = 32 (o agregado admitido, n × 0,05·C, passa de C). n = 8 e 16 descritivos.
+- P30: ISR(A2 rlFrac 0,05) ≤ 60% (o limite, cerca de 9,8/s, fica abaixo da taxa do usuário). rlFrac 0,1 descritivo.
+- P31a (sanidade, vale por construção): CFP(A6D) ≤ −90 p.p. P31b: ISR(A6) − ISR(A6L 0,05) ≥ 20 p.p. (ρ = 0 e 2; picos 40, 60, 80).
+- P32 (ρ = 0): com desvio, o usuário marcado é liberado até 16 s em ≥ 95% das execuções; com descarte, em nenhuma (a face descartada não recebe Data, e a razão continua zero). Limite 0,05 descritivo. A parte do descarte decorre do mecanismo.
+Análise: analysis/analyze_e8.py, mesma regra de decisão do protocol-v1; proporções da P32 decididas pelo valor observado. Tag protocol-e8 antes da primeira semente 401.
+
+## RESULTADOS do E6 e do E8 (2026-12-27; extensões pós-protocol-v1)
+Coleta: E6 com 900 execuções (sementes 301 a 330, tag protocol-e6) e E8 com 2.220 (sementes 401 a 430, tag protocol-e8), 0 falhas. Tabelas em docs/resultados/e6 e e8; manifestos em docs/manifest_e6.sha256 e manifest_e8.sha256. Valores em p.p. de ISR.
+
+E6 (topo 2; marcas injetadas): todas as predições confirmadas.
+- P22 (6/6): CFP(A6C) entre −1,02 e 0,00.
+- P23 (4/4): A6C − A6 entre +12,98 e +16,97.
+- P24 (6/6): A6C − A6L(0,5) entre −0,06 e +2,22.
+- P25 e P26 (6/6 cada): 30/30 em todas as células. P27 (3/3): |CFP| = 0,00.
+- Descritivo: o usuário não foi confirmado como atacante em nenhuma execução.
+
+E8 (topo 1): todas as predições com critério confirmadas.
+- P28 (8/8): A5D − A5 = 0,00. No ataque distribuído simulado, o descarte recupera tanto quanto o desvio.
+- P29 (4/4): A5 − A5L(0,05) de 0,48 a 0,50 com 4 atacantes e de 36,32 a 43,62 com 32. Descritivo: 0,82 a 1,42 com 8; 1,88 a 11,15 com 16.
+- P30 (8/8): ISR do A2 com rlFrac 0,05 entre 7,00 e 51,20.
+- P31a (6/6): CFP(A6D) entre −99,94 e −99,62. P31b (6/6): A6 − A6L(0,05) entre 65,17 e 82,64.
+- P32 (6/6): usuário liberado em 30/30 com desvio e em 0/30 com descarte, nos três picos. Descritivo: limite 0,05 também libera (30/30).
+- Descritivo: CFP(A6) = −0,01 a −0,02 (rho = 0) e −7,63 / −12,92 / −16,57 (rho = 2), próximo da confirmação (−7,83 / −12,89 / −16,55).
+
+Leitura:
+1. A vantagem no ataque distribuído é sobre a limitação de taxa nas taxas testadas, não sobre o descarte. Não afirmar que só o desvio resolve esse cenário.
+2. O que distingue o desvio do descarte, neste estudo, é o custo do falso positivo e a reversibilidade. O custo é condicionado a um erro injetado; a parte do descarte na P32 decorre do mecanismo.
+3. O A6C descarta o atacante depois de confirmá-lo. Não foram testados: quarentena indisponível, atacante com nomes válidos e detecção real em vez de marca injetada.
+
+## Registro das verificações (anotado após as coletas)
+- Reprodutibilidade (repro_check.py, 40 execuções, 110 arquivos): 0 divergências.
+- Validação da topologia 2 (validate_topo2.sh): passou.
+- Regressão após implementar o E6: 9/9 idênticas.
+- A declaração do E6 está datada de 2026-12-23, mas foi commitada em 2026-12-27.

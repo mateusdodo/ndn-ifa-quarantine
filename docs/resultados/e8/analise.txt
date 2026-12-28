@@ -1,0 +1,62 @@
+family                      cell  estimativa  ic_lo  ic_hi    decisao
+   CFP            rho=0, pico 40       -0.01  -0.03   0.00 descritiva
+   CFP            rho=0, pico 60       -0.01  -0.02   0.00 descritiva
+   CFP            rho=0, pico 80       -0.02  -0.03  -0.01 descritiva
+   CFP            rho=2, pico 40       -7.63  -8.01  -7.25 descritiva
+   CFP            rho=2, pico 60      -12.92 -13.50 -12.34 descritiva
+   CFP            rho=2, pico 80      -16.57 -17.01 -16.11 descritiva
+   P28          nAtk=04, pico 20        0.00   0.00   0.00 confirmada
+   P28          nAtk=04, pico 60        0.00   0.00   0.00 confirmada
+   P28          nAtk=08, pico 20        0.00   0.00   0.00 confirmada
+   P28          nAtk=08, pico 60        0.00   0.00   0.00 confirmada
+   P28          nAtk=16, pico 20        0.00   0.00   0.00 confirmada
+   P28          nAtk=16, pico 60        0.00   0.00   0.00 confirmada
+   P28          nAtk=32, pico 20        0.00   0.00   0.00 confirmada
+   P28          nAtk=32, pico 60        0.00   0.00   0.00 confirmada
+   P29          nAtk=04, pico 20        0.48   0.31   0.67 confirmada
+   P29          nAtk=04, pico 60        0.50   0.40   0.60 confirmada
+   P29          nAtk=08, pico 20        0.82   0.63   1.03 descritiva
+   P29          nAtk=08, pico 60        1.42   1.19   1.63 descritiva
+   P29          nAtk=16, pico 20        1.88   1.60   2.18 descritiva
+   P29          nAtk=16, pico 60       11.15  10.66  11.63 descritiva
+   P29          nAtk=32, pico 20       36.32  34.47  38.22 confirmada
+   P29          nAtk=32, pico 60       43.62  42.46  44.80 confirmada
+   P30 nAtk=04, pico 20, rl=0.05       44.77  42.13  47.39 confirmada
+   P30  nAtk=04, pico 20, rl=0.1       99.13  98.74  99.47 descritiva
+   P30 nAtk=04, pico 60, rl=0.05       17.05  15.97  18.18 confirmada
+   P30  nAtk=04, pico 60, rl=0.1       33.86  31.52  36.51 descritiva
+   P30 nAtk=08, pico 20, rl=0.05       43.51  40.83  46.10 confirmada
+   P30  nAtk=08, pico 20, rl=0.1       90.37  89.21  91.56 descritiva
+   P30 nAtk=08, pico 60, rl=0.05       19.25  17.75  20.79 confirmada
+   P30  nAtk=08, pico 60, rl=0.1       39.75  37.99  41.66 descritiva
+   P30 nAtk=16, pico 20, rl=0.05       51.20  47.84  54.55 confirmada
+   P30  nAtk=16, pico 20, rl=0.1       55.26  53.04  57.46 descritiva
+   P30 nAtk=16, pico 60, rl=0.05       19.10  18.22  20.03 confirmada
+   P30  nAtk=16, pico 60, rl=0.1       15.89  14.48  17.43 descritiva
+   P30 nAtk=32, pico 20, rl=0.05       26.61  25.08  28.10 confirmada
+   P30  nAtk=32, pico 20, rl=0.1       36.53  34.99  38.13 descritiva
+   P30 nAtk=32, pico 60, rl=0.05        7.00   6.54   7.50 confirmada
+   P30  nAtk=32, pico 60, rl=0.1       12.27  11.72  12.87 descritiva
+  P31a            rho=0, pico 40      -99.94 -99.97 -99.91 confirmada
+  P31a            rho=0, pico 60      -99.82 -99.87 -99.76 confirmada
+  P31a            rho=0, pico 80      -99.69 -99.78 -99.57 confirmada
+  P31a            rho=2, pico 40      -99.89 -99.93 -99.83 confirmada
+  P31a            rho=2, pico 60      -99.84 -99.89 -99.80 confirmada
+  P31a            rho=2, pico 80      -99.62 -99.73 -99.51 confirmada
+  P31b            rho=0, pico 40       72.93  71.40  74.44 confirmada
+  P31b            rho=0, pico 60       80.00  78.90  81.07 confirmada
+  P31b            rho=0, pico 80       82.64  81.66  83.59 confirmada
+  P31b            rho=2, pico 40       65.17  63.70  66.56 confirmada
+  P31b            rho=2, pico 60       66.12  64.92  67.27 confirmada
+  P31b            rho=2, pico 80       65.18  63.84  66.49 confirmada
+   P32              pico 40, A6R      100.00 100.00 100.00 confirmada
+   P32             pico 40, A6RD        0.00   0.00   0.00 confirmada
+   P32             pico 40, A6RL      100.00 100.00 100.00 descritiva
+   P32              pico 60, A6R      100.00 100.00 100.00 confirmada
+   P32             pico 60, A6RD        0.00   0.00   0.00 confirmada
+   P32             pico 60, A6RL      100.00 100.00 100.00 descritiva
+   P32              pico 80, A6R      100.00 100.00 100.00 confirmada
+   P32             pico 80, A6RD        0.00   0.00   0.00 confirmada
+   P32             pico 80, A6RL      100.00 100.00 100.00 descritiva
+
+saidas em sim/results/analysis_e8/

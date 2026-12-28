@@ -1,0 +1,60 @@
+family,hyp,cell,n,estimativa,ic_lo,ic_hi,theta,direcao,p_wilcoxon,cliff_delta,decisao,nota,p_holm
+CFP,"CFP(A6), descritivo","rho=0, pico 40",30,-0.0109,-0.0274,0.0000,None,descritiva,0.1797,-0.0289,descritiva,,0.3594
+CFP,"CFP(A6), descritivo","rho=0, pico 60",30,-0.0075,-0.0188,0.0000,None,descritiva,0.1797,-0.0122,descritiva,,0.3594
+CFP,"CFP(A6), descritivo","rho=0, pico 80",30,-0.0199,-0.0335,-0.0087,None,descritiva,0.0004,-0.0944,descritiva,,0.0013
+CFP,"CFP(A6), descritivo","rho=2, pico 40",30,-7.6345,-8.0102,-7.2521,None,descritiva,0.0000,-1.0000,descritiva,,0.0000
+CFP,"CFP(A6), descritivo","rho=2, pico 60",30,-12.9230,-13.5047,-12.3442,None,descritiva,0.0000,-1.0000,descritiva,,0.0000
+CFP,"CFP(A6), descritivo","rho=2, pico 80",30,-16.5687,-17.0087,-16.1095,None,descritiva,0.0000,-1.0000,descritiva,,0.0000
+P28,|ISR(A5D) - ISR(A5)| <= 3 p.p.,"nAtk=04, pico 20",30,0.0000,0.0000,0.0000,"(-3, 3)",in,1.0000,0.0000,confirmada,,1.0000
+P28,|ISR(A5D) - ISR(A5)| <= 3 p.p.,"nAtk=04, pico 60",30,0.0000,0.0000,0.0000,"(-3, 3)",in,1.0000,0.0000,confirmada,,1.0000
+P28,|ISR(A5D) - ISR(A5)| <= 3 p.p.,"nAtk=08, pico 20",30,0.0000,0.0000,0.0000,"(-3, 3)",in,1.0000,0.0000,confirmada,,1.0000
+P28,|ISR(A5D) - ISR(A5)| <= 3 p.p.,"nAtk=08, pico 60",30,0.0000,0.0000,0.0000,"(-3, 3)",in,1.0000,0.0000,confirmada,,1.0000
+P28,|ISR(A5D) - ISR(A5)| <= 3 p.p.,"nAtk=16, pico 20",30,0.0000,0.0000,0.0000,"(-3, 3)",in,1.0000,0.0000,confirmada,,1.0000
+P28,|ISR(A5D) - ISR(A5)| <= 3 p.p.,"nAtk=16, pico 60",30,0.0000,0.0000,0.0000,"(-3, 3)",in,1.0000,0.0000,confirmada,,1.0000
+P28,|ISR(A5D) - ISR(A5)| <= 3 p.p.,"nAtk=32, pico 20",30,0.0000,0.0000,0.0000,"(-3, 3)",in,1.0000,0.0000,confirmada,,1.0000
+P28,|ISR(A5D) - ISR(A5)| <= 3 p.p.,"nAtk=32, pico 60",30,0.0000,0.0000,0.0000,"(-3, 3)",in,1.0000,0.0000,confirmada,,1.0000
+P29,"ISR(A5) - ISR(A5L 0,05): <= 5 (n=4), >= 20 (n=32)","nAtk=04, pico 20",30,0.4790,0.3099,0.6715,5,le,0.0001,0.1967,confirmada,,0.0001
+P29,"ISR(A5) - ISR(A5L 0,05): <= 5 (n=4), >= 20 (n=32)","nAtk=04, pico 60",30,0.4977,0.4029,0.5990,5,le,0.0000,0.4000,confirmada,,0.0000
+P29,"ISR(A5) - ISR(A5L 0,05): <= 5 (n=4), >= 20 (n=32)","nAtk=08, pico 20",30,0.8232,0.6272,1.0252,None,descritiva,0.0000,0.4189,descritiva,,0.0000
+P29,"ISR(A5) - ISR(A5L 0,05): <= 5 (n=4), >= 20 (n=32)","nAtk=08, pico 60",30,1.4156,1.1919,1.6278,None,descritiva,0.0000,0.7689,descritiva,,0.0000
+P29,"ISR(A5) - ISR(A5L 0,05): <= 5 (n=4), >= 20 (n=32)","nAtk=16, pico 20",30,1.8810,1.5962,2.1818,None,descritiva,0.0000,0.7844,descritiva,,0.0000
+P29,"ISR(A5) - ISR(A5L 0,05): <= 5 (n=4), >= 20 (n=32)","nAtk=16, pico 60",30,11.1540,10.6635,11.6251,None,descritiva,0.0000,1.0000,descritiva,,0.0000
+P29,"ISR(A5) - ISR(A5L 0,05): <= 5 (n=4), >= 20 (n=32)","nAtk=32, pico 20",30,36.3174,34.4677,38.2170,20,ge,0.0000,1.0000,confirmada,,0.0000
+P29,"ISR(A5) - ISR(A5L 0,05): <= 5 (n=4), >= 20 (n=32)","nAtk=32, pico 60",30,43.6241,42.4610,44.7958,20,ge,0.0000,1.0000,confirmada,,0.0000
+P30,ISR(A2 rl=0.05) <= 60%,"nAtk=04, pico 20, rl=0.05",30,44.7720,42.1283,47.3867,60,le,,,confirmada,,
+P30,"ISR(A2 rl=0.1), descritivo","nAtk=04, pico 20, rl=0.1",30,99.1267,98.7427,99.4742,None,descritiva,,,descritiva,,
+P30,ISR(A2 rl=0.05) <= 60%,"nAtk=04, pico 60, rl=0.05",30,17.0543,15.9748,18.1842,60,le,,,confirmada,,
+P30,"ISR(A2 rl=0.1), descritivo","nAtk=04, pico 60, rl=0.1",30,33.8578,31.5195,36.5055,None,descritiva,,,descritiva,,
+P30,ISR(A2 rl=0.05) <= 60%,"nAtk=08, pico 20, rl=0.05",30,43.5139,40.8309,46.1014,60,le,,,confirmada,,
+P30,"ISR(A2 rl=0.1), descritivo","nAtk=08, pico 20, rl=0.1",30,90.3705,89.2107,91.5561,None,descritiva,,,descritiva,,
+P30,ISR(A2 rl=0.05) <= 60%,"nAtk=08, pico 60, rl=0.05",30,19.2524,17.7524,20.7939,60,le,,,confirmada,,
+P30,"ISR(A2 rl=0.1), descritivo","nAtk=08, pico 60, rl=0.1",30,39.7497,37.9902,41.6649,None,descritiva,,,descritiva,,
+P30,ISR(A2 rl=0.05) <= 60%,"nAtk=16, pico 20, rl=0.05",30,51.1985,47.8361,54.5523,60,le,,,confirmada,,
+P30,"ISR(A2 rl=0.1), descritivo","nAtk=16, pico 20, rl=0.1",30,55.2617,53.0409,57.4598,None,descritiva,,,descritiva,,
+P30,ISR(A2 rl=0.05) <= 60%,"nAtk=16, pico 60, rl=0.05",30,19.1005,18.2210,20.0324,60,le,,,confirmada,,
+P30,"ISR(A2 rl=0.1), descritivo","nAtk=16, pico 60, rl=0.1",30,15.8936,14.4809,17.4344,None,descritiva,,,descritiva,,
+P30,ISR(A2 rl=0.05) <= 60%,"nAtk=32, pico 20, rl=0.05",30,26.6148,25.0801,28.1012,60,le,,,confirmada,,
+P30,"ISR(A2 rl=0.1), descritivo","nAtk=32, pico 20, rl=0.1",30,36.5311,34.9886,38.1306,None,descritiva,,,descritiva,,
+P30,ISR(A2 rl=0.05) <= 60%,"nAtk=32, pico 60, rl=0.05",30,6.9990,6.5368,7.4951,60,le,,,confirmada,,
+P30,"ISR(A2 rl=0.1), descritivo","nAtk=32, pico 60, rl=0.1",30,12.2711,11.7204,12.8696,None,descritiva,,,descritiva,,
+P31a,CFP(A6D) <= -90 p.p. (controle de sanidade),"rho=0, pico 40",30,-99.9394,-99.9670,-99.9106,-90,le,0.0000,-1.0000,confirmada,,0.0000
+P31a,CFP(A6D) <= -90 p.p. (controle de sanidade),"rho=0, pico 60",30,-99.8200,-99.8739,-99.7605,-90,le,0.0000,-1.0000,confirmada,,0.0000
+P31a,CFP(A6D) <= -90 p.p. (controle de sanidade),"rho=0, pico 80",30,-99.6861,-99.7788,-99.5721,-90,le,0.0000,-1.0000,confirmada,,0.0000
+P31a,CFP(A6D) <= -90 p.p. (controle de sanidade),"rho=2, pico 40",30,-99.8889,-99.9344,-99.8341,-90,le,0.0000,-1.0000,confirmada,,0.0000
+P31a,CFP(A6D) <= -90 p.p. (controle de sanidade),"rho=2, pico 60",30,-99.8449,-99.8873,-99.8000,-90,le,0.0000,-1.0000,confirmada,,0.0000
+P31a,CFP(A6D) <= -90 p.p. (controle de sanidade),"rho=2, pico 80",30,-99.6243,-99.7297,-99.5062,-90,le,0.0000,-1.0000,confirmada,,0.0000
+P31b,"ISR(A6) - ISR(A6L 0,05) >= 20 p.p.","rho=0, pico 40",30,72.9332,71.4000,74.4411,20,ge,0.0000,1.0000,confirmada,,0.0000
+P31b,"ISR(A6) - ISR(A6L 0,05) >= 20 p.p.","rho=0, pico 60",30,79.9991,78.9029,81.0716,20,ge,0.0000,1.0000,confirmada,,0.0000
+P31b,"ISR(A6) - ISR(A6L 0,05) >= 20 p.p.","rho=0, pico 80",30,82.6437,81.6599,83.5932,20,ge,0.0000,1.0000,confirmada,,0.0000
+P31b,"ISR(A6) - ISR(A6L 0,05) >= 20 p.p.","rho=2, pico 40",30,65.1698,63.7026,66.5604,20,ge,0.0000,1.0000,confirmada,,0.0000
+P31b,"ISR(A6) - ISR(A6L 0,05) >= 20 p.p.","rho=2, pico 60",30,66.1240,64.9236,67.2721,20,ge,0.0000,1.0000,confirmada,,0.0000
+P31b,"ISR(A6) - ISR(A6L 0,05) >= 20 p.p.","rho=2, pico 80",30,65.1779,63.8404,66.4864,20,ge,0.0000,1.0000,confirmada,,0.0000
+P32,% de execucoes com usuario liberado ate 16 s (A6R),"pico 40, A6R",30,100.0000,100.0000,100.0000,95,ge,,,confirmada,30/30,
+P32,% de execucoes com usuario liberado ate 16 s (A6RD),"pico 40, A6RD",30,0.0000,0.0000,0.0000,0,le,,,confirmada,0/30,
+P32,% de execucoes com usuario liberado ate 16 s (A6RL),"pico 40, A6RL",30,100.0000,100.0000,100.0000,None,descritiva,,,descritiva,30/30,
+P32,% de execucoes com usuario liberado ate 16 s (A6R),"pico 60, A6R",30,100.0000,100.0000,100.0000,95,ge,,,confirmada,30/30,
+P32,% de execucoes com usuario liberado ate 16 s (A6RD),"pico 60, A6RD",30,0.0000,0.0000,0.0000,0,le,,,confirmada,0/30,
+P32,% de execucoes com usuario liberado ate 16 s (A6RL),"pico 60, A6RL",30,100.0000,100.0000,100.0000,None,descritiva,,,descritiva,30/30,
+P32,% de execucoes com usuario liberado ate 16 s (A6R),"pico 80, A6R",30,100.0000,100.0000,100.0000,95,ge,,,confirmada,30/30,
+P32,% de execucoes com usuario liberado ate 16 s (A6RD),"pico 80, A6RD",30,0.0000,0.0000,0.0000,0,le,,,confirmada,0/30,
+P32,% de execucoes com usuario liberado ate 16 s (A6RL),"pico 80, A6RL",30,100.0000,100.0000,100.0000,None,descritiva,,,descritiva,30/30,
