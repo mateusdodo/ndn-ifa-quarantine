@@ -462,3 +462,9 @@ Leitura:
 1. A vantagem no ataque distribuído é sobre a limitação de taxa nas taxas testadas, não sobre o descarte. Não afirmar que só o desvio resolve esse cenário.
 2. O que distingue o desvio do descarte, neste estudo, é o custo do falso positivo e a reversibilidade. O custo é condicionado a um erro injetado; a parte do descarte na P32 decorre do mecanismo.
 3. O A6C descarta o atacante depois de confirmá-lo. Não foram testados: quarentena indisponível, atacante com nomes válidos e detecção real em vez de marca injetada.
+
+## Registro das verificações (anotado após as coletas)
+- Reprodutibilidade (repro_check.py, 40 execuções, 110 arquivos): 0 divergências.
+- Validação da topologia 2 (validate_topo2.sh): passou.
+- Regressão após implementar o E6: 9/9 idênticas.
+- A declaração do E6 está datada de 2026-12-23, mas foi commitada em 2026-12-27.
